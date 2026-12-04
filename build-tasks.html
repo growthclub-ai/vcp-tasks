@@ -1,0 +1,798 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>VCP Webinar Build Tasks</title>
+<style type="text/css">@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:800;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:800;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:800;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:800;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:800;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:800;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:800;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}</style>
+<style>
+/* Layout: one reading column on crystalline white. Day timeline strip, then one section per day, then open decisions and channel timing. Tantra violet for the GrowthClub team, teal for Shaun, grey for shared tasks. */
+:root{
+  --bg:#FFFFFF; --card:#FFFFFF; --fg:#0F1222; --muted:#5B6175; --line:#E7E9F1; --soft:#F7F8FC; --soft2:#F1F3F9;
+  --brand:#7C3AED; --brand-ink:#6D28D9; --brand-soft:#F5F3FF; --brand-line:#DDD6FE;
+  --glenn:#0E7490; --glenn-soft:#ECFEFF; --glenn-line:#A5F3FC;
+  --warn:#B45309; --warn-soft:#FFF8EE;
+  --sans:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:900px;margin:0 auto;padding-block:28px 72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{text-wrap:balance;margin:0;letter-spacing:-0.015em}
+header{display:grid;gap:16px;padding-bottom:22px}
+.top{display:flex;align-items:center;gap:16px}
+.mark{width:84px;height:84px;flex:none}
+.mark svg{display:block;width:100%;height:100%}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-ink)}
+h1{font-size:clamp(26px,4.6vw,38px);font-weight:800;line-height:1.12}
+.lede{color:var(--muted);max-width:66ch;margin:0}
+.lede b{color:var(--fg);font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stat{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-width:0}
+.stat .k{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:600}
+.stat .v{font-size:23px;font-weight:700;font-variant-numeric:tabular-nums;margin-top:2px}
+.stat .s{font-size:12px;color:var(--muted)}
+.bar{height:6px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.legend{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px;color:var(--muted)}
+.sync{display:inline-flex;gap:6px;align-items:center;margin-left:auto}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--muted)}
+.dot.on{background:#16A34A}
+.tag{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:99px;border:1px solid;white-space:nowrap}
+.tag.team{color:var(--brand-ink);background:var(--brand-soft);border-color:var(--brand-line)}
+.tag.both{color:var(--fg);background:var(--soft);border-color:var(--line)}
+.tag.shaun{color:var(--glenn);background:var(--glenn-soft);border-color:var(--glenn-line)}
+/* day strip */
+.days{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:4px}
+.days a{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card);min-width:0}
+.days a:hover{border-color:var(--brand-line);background:var(--brand-soft)}
+.days .dn{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-ink)}
+.days .dd{font-size:14px;font-weight:600;margin-top:2px}
+.days .dp{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;margin-top:2px}
+.days a.today{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand) inset}
+.days a.today .dn::after{content:"  Today";color:var(--brand)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;margin:26px 0 4px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--card)}
+.seg{flex-wrap:wrap}
+.seg button{white-space:nowrap;font:inherit;font-size:13px;border:0;background:none;color:var(--muted);padding:7px 12px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--brand-soft);color:var(--brand-ink);font-weight:600}
+button:focus-visible,a:focus-visible,input:focus-visible+.box{outline:2px solid var(--brand);outline-offset:2px}
+/* day sections */
+section.day{margin-top:30px;scroll-margin-top:16px}
+.dayhead{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 16px;align-items:center;padding:16px 18px;border-radius:14px 14px 0 0;background:var(--soft);border:1px solid var(--line);border-bottom:0}
+.daybadge{grid-row:span 2;display:grid;place-items:center;min-width:64px;height:64px;border-radius:12px;background:var(--brand);color:#fff;text-align:center;line-height:1.1;padding:0 8px}
+.daybadge small{display:block;font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+.daybadge b{font-size:22px;font-weight:800}
+.dayhead h2{font-size:19px;font-weight:700}
+.dayhead .goal{font-size:14px;color:var(--muted);grid-column:2}
+.dayhead .count{grid-row:1/span 2;grid-column:3;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.daybar{height:4px;background:var(--line);border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.daybar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+ul.tasks{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-top:0;border-radius:0 0 14px 14px;overflow:hidden}
+ul.tasks li + li{border-top:1px solid var(--line)}
+label.task{display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;padding:13px 18px;cursor:pointer}
+label.task:hover{background:var(--soft)}
+label.task input{position:absolute;opacity:0;pointer-events:none}
+.box{width:20px;height:20px;border-radius:6px;border:1.5px solid #A3A8BA;margin-top:1px;display:grid;place-items:center;background:var(--card)}
+.box svg{width:12px;height:12px;opacity:0}
+input:checked + .box{background:var(--brand);border-color:var(--brand)}
+input:checked + .box svg{opacity:1}
+.tt{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.tt strong{font-weight:600}
+.task .d{color:var(--muted);font-size:14px;margin-top:2px}
+.agenda{margin:8px 0 2px;padding:10px 12px 10px 28px;background:var(--glenn-soft);border:1px solid var(--glenn-line);border-radius:10px;font-size:13.5px;color:var(--fg);display:grid;gap:2px}
+.agenda li::marker{color:var(--glenn)}
+.task.done .tt strong{text-decoration:line-through;text-decoration-color:#A3A8BA;color:var(--muted)}
+.hide-done li:has(.task.done){display:none}
+.only-shaun li:has(.tag.team),.only-shaun li:has(.tag.both){display:none}
+.only-team li:has(.tag.shaun),.only-team li:has(.tag.both){display:none}
+.note{background:var(--warn-soft);border:1px solid #FDE7C7;border-radius:12px;padding:12px 14px;font-size:14px;margin-top:12px}
+.note b{color:var(--warn)}
+h2.big{font-size:23px;font-weight:800;margin-top:52px;padding-top:24px;border-top:1px solid var(--line)}
+.tablewrap{overflow-x:auto;margin-top:12px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:600;background:var(--soft)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.total td{font-weight:700;border-bottom:0;background:var(--brand-soft)}
+td small{color:var(--muted);display:block;font-size:12px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.calc{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px}
+.calc h3{font-size:15px;font-weight:600;margin-bottom:6px}
+.calc p{margin:4px 0;font-size:14px;color:var(--muted)}
+.calc .eq{font-variant-numeric:tabular-nums;color:var(--fg);font-weight:500}
+footer{margin-top:44px;color:var(--muted);font-size:12px}
+@media (max-width:760px){.days{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:640px){.stats{grid-template-columns:1fr 1fr}.stats .stat:first-child{grid-column:1/-1}.grid2{grid-template-columns:1fr}.dayhead{grid-template-columns:auto minmax(0,1fr)}.dayhead .count{grid-column:2;grid-row:auto;text-align:left}}
+@media (prefers-reduced-motion:reduce){.bar i,.daybar i{transition:none}}
+/* FO-55: the Tantra mark, animated branch by branch (src/lib/tantraMark.ts). The branches grow out of the head, then
+   sway about their roots while a light runs out along them; the head and the face stay still. Reduced motion: still. */
+.tm { overflow: visible; --tm-amp: 1.5;
+  --tm-navy: #0e2c48; --tm-mag: #bc2a80; --tm-grn: #31b484; --tm-sb: #8b705f; --tm-sg: #3f8c66; --tm-sy: #c2ae7e;
+  --tm-dot: #f6e6bd; --tm-rim: #c9ab7e; --tm-sp: #a8773c; --tm-spc: #fff6dc; --tm-ray: #ffffff;
+  --tm-h0: #8f8378; --tm-h1: #6c625b; --tm-f0: #faf9f4; --tm-f1: #ddd2c6; --tm-f2: #a39588; }
+/* Dark: the light version of the mark (as the chat's white artwork): sky lines, gold strands, a glowing face. */
+.dark .tm {
+  --tm-navy: #7fa9e3; --tm-mag: #e45bb0; --tm-grn: #45d6a0; --tm-sb: #d6b98d; --tm-sg: #5fcb9e; --tm-sy: #f1dca4;
+  --tm-dot: #fff1cc; --tm-rim: #e2c48e; --tm-sp: #f0c46c; --tm-spc: #fffbe9; --tm-ray: #ffffff;
+  --tm-h0: #b3a597; --tm-h1: #8a7e73; --tm-f0: #fffdf6; --tm-f1: #ece1d2; --tm-f2: #bfae9c; }
+.tm .tm-s, .tm .tm-r, .tm .ray { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.tm .tm-s, .tm .tm-r { stroke-dasharray: 1 1.01; }
+.tm .tm-navy { stroke: var(--tm-navy); } .tm .tm-mag { stroke: var(--tm-mag); } .tm .tm-grn { stroke: var(--tm-grn); }
+.tm .tm-sb { stroke: var(--tm-sb); stroke-opacity: .66; } .tm .tm-sg { stroke: var(--tm-sg); stroke-opacity: .75; } .tm .tm-sy { stroke: var(--tm-sy); stroke-opacity: .88; }
+.tm .tm-d { fill: var(--tm-dot); stroke: var(--tm-rim); stroke-width: .9; }
+.tm .tm-k path { fill: var(--tm-sp); } .tm .tm-k circle { fill: var(--tm-spc); }
+.tm .tm-h0 { stop-color: var(--tm-h0); } .tm .tm-h1 { stop-color: var(--tm-h1); }
+.tm .tm-f0 { stop-color: var(--tm-f0); } .tm .tm-f1 { stop-color: var(--tm-f1); } .tm .tm-f2 { stop-color: var(--tm-f2); }
+.tm .tm-b, .tm .tm-d, .tm .tm-k { transform-box: view-box; }
+.tm .tm-s, .tm .tm-r { animation: tm-grow var(--gd, .32s) linear var(--gs) both; }
+.tm .tm-d { animation: tm-pop .4s cubic-bezier(.3, 1.6, .5, 1) var(--gs) both; }
+.tm .tm-k { animation: tm-pop .4s cubic-bezier(.3, 1.6, .5, 1) var(--gs) both, tm-twinkle 2.8s ease-in-out calc(var(--gs) + .4s + var(--kd)) infinite; }
+.tm .tm-b { animation: tm-sway 6s ease-in-out calc(2s + var(--sd)) infinite; }
+.tm .ray { stroke: var(--tm-ray); stroke-opacity: .9; stroke-dasharray: 16 398; stroke-dashoffset: 16; animation: tm-run 6s linear infinite; }
+@keyframes tm-grow { from { stroke-dashoffset: 1.002; } to { stroke-dashoffset: 0; } }
+@keyframes tm-pop { from { transform: scale(0); } to { transform: scale(1); } }
+@keyframes tm-twinkle { 0%, 100% { transform: scale(1) rotate(0); } 50% { transform: scale(.7) rotate(22deg); } }
+@keyframes tm-sway { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(calc(var(--sa) * var(--tm-amp))); } 75% { transform: rotate(calc(var(--sa) * var(--tm-amp) * -1)); } }
+@keyframes tm-run { from { stroke-dashoffset: 16; } to { stroke-dashoffset: -398; } }
+@media (prefers-reduced-motion: reduce) {
+  .tm .tm-s, .tm .tm-r, .tm .tm-d, .tm .tm-k, .tm .tm-b, .tm .ray { animation: none; }
+  .tm .ray { opacity: 0; }
+}
+
+</style>
+<style>html,body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head><body>
+
+<div class="wrap">
+<header>
+  <div class="top">
+    <div class="mark"><svg class="tm" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><radialGradient id="tmpow-h" gradientUnits="userSpaceOnUse" cx="256" cy="350" r="85"><stop offset="0" class="tm-h0"/><stop offset="1" class="tm-h1"/></radialGradient><radialGradient id="tmpow-f" gradientUnits="userSpaceOnUse" cx="254" cy="356" r="72"><stop offset="0" class="tm-f0"/><stop offset=".45" class="tm-f1"/><stop offset="1" class="tm-f2"/></radialGradient></defs><g class="tm-b" style="transform-origin:110px 284px;--sd:0s;--sa:1.6deg"><path class="tm-s tm-navy" d="M110 284C108.5 284 103.1 284.2 100.9 283.9C98.7 283.6 97.7 282.3 97 282" pathLength="1" style="stroke-width:1.1;--gs:0.52s;--gd:0.06s"/><path class="tm-s tm-navy" d="M102 280C101.6 280 100.2 279.8 99.4 280.1C98.6 280.4 97.4 281.7 97 282" pathLength="1" style="stroke-width:1.4;--gs:0.56s;--gd:0.02s"/><path class="tm-s tm-navy" d="M97 282C94 282 82.8 282 78.9 281.8C75.1 281.6 75 281.3 73.9 280.9C72.8 280.5 73.3 279.3 72.2 279.2C71.1 279.1 68.2 280 67.4 280.2" pathLength="1" style="stroke-width:5.9;--gs:0.58s;--gd:0.13s"/><path class="ray" d="M97 282C94 282 82.8 282 78.9 281.8C75.1 281.6 75 281.3 73.9 280.9C72.8 280.5 73.3 279.3 72.2 279.2C71.1 279.1 68.2 280 67.4 280.2" style="stroke-width:3.25;animation-delay:3.42s"/><circle class="tm-r tm-navy" cx="58.7" cy="282.6" r="9" pathLength="1" style="stroke-width:4.32;--gs:1.16s"/></g><g class="tm-b" style="transform-origin:161px 264px;--sd:0.83s;--sa:-1.6deg"><path class="tm-s tm-mag" d="M161 264C160.5 263.7 160.4 264.4 157.8 262.4C155.2 260.4 147.8 253.7 145.2 251.8C142.6 249.9 142.5 251.1 142 251" pathLength="1" style="stroke-width:3.1;--gs:0.45s;--gd:0.1s"/><path class="ray" d="M161 264C160.5 263.7 160.4 264.4 157.8 262.4C155.2 260.4 147.8 253.7 145.2 251.8C142.6 249.9 142.5 251.1 142 251" style="stroke-width:1.71;animation-delay:2.99s"/><path class="tm-s tm-mag" d="M141 250C140.8 249.5 140.7 248.3 139.8 247.1C138.9 245.9 141 247.5 135.6 242.6C130.2 237.7 113.7 221.9 107.2 217.6C100.7 213.3 100.2 216.9 96.6 217C93 217.1 87.6 217.8 85.8 218" pathLength="1" style="stroke-width:3.1;--gs:0.55s;--gd:0.3s"/><path class="ray" d="M141 250C140.8 249.5 140.7 248.3 139.8 247.1C138.9 245.9 141 247.5 135.6 242.6C130.2 237.7 113.7 221.9 107.2 217.6C100.7 213.3 100.2 216.9 96.6 217C93 217.1 87.6 217.8 85.8 218" style="stroke-width:1.71;animation-delay:3.32s"/><path class="tm-s tm-mag" d="M140 251L111.5 251.8" pathLength="1" style="stroke-width:2.7;--gs:0.55s;--gd:0.12s"/><path class="ray" d="M140 251L111.5 251.8" style="stroke-width:1.49;animation-delay:3.33s"/><circle class="tm-r tm-mag" cx="76.7" cy="217.9" r="9.12" pathLength="1" style="stroke-width:2.7;--gs:1.51s"/><circle class="tm-r tm-mag" cx="102.4" cy="251.5" r="9.12" pathLength="1" style="stroke-width:2.7;--gs:1.34s"/></g><g class="tm-b" style="transform-origin:173px 244px;--sd:1.66s;--sa:1.6deg"><path class="tm-s tm-navy" d="M173 244C172.7 243.2 171.4 240.8 171.1 239.1C170.8 237.4 171 234.8 171 234" pathLength="1" style="stroke-width:4.6;--gs:0.55s;--gd:0.05s"/><path class="tm-s tm-navy" d="M171 233C171.8 232.7 174.1 232.4 175.7 231.1C177.3 229.8 179.9 226.2 180.8 224.9C181.7 223.6 181 223.3 181 223" pathLength="1" style="stroke-width:4.6;--gs:0.6s;--gd:0.07s"/><path class="ray" d="M171 233C171.8 232.7 174.1 232.4 175.7 231.1C177.3 229.8 179.9 226.2 180.8 224.9C181.7 223.6 181 223.3 181 223" style="stroke-width:2.53;animation-delay:3.49s"/><path class="tm-s tm-navy" d="M170 233C169.1 230.1 167.7 220.3 164.7 215.5C161.7 210.7 154.8 206.9 152.2 204.2C149.6 201.4 149.5 199.9 149 199" pathLength="1" style="stroke-width:4.6;--gs:0.61s;--gd:0.18s"/><path class="ray" d="M170 233C169.1 230.1 167.7 220.3 164.7 215.5C161.7 210.7 154.8 206.9 152.2 204.2C149.6 201.4 149.5 199.9 149 199" style="stroke-width:2.53;animation-delay:3.5s"/><path class="tm-s tm-navy" d="M181 222L179 219" pathLength="1" style="stroke-width:2.2;--gs:0.66s;--gd:0.02s"/><path class="tm-s tm-navy" d="M182 222C182.9 221.4 186.5 219.3 187.7 218.2C188.9 217 188.2 216.4 189.2 215.1C190.1 213.8 192.3 212.2 193.4 210.6C194.5 209 195 209 195.6 205.4C196.2 201.8 196.6 197 196.8 189.1C197 181.2 197 163.2 197 158" pathLength="1" style="stroke-width:4.3;--gs:0.66s;--gd:0.3s"/><path class="ray" d="M182 222C182.9 221.4 186.5 219.3 187.7 218.2C188.9 217 188.2 216.4 189.2 215.1C190.1 213.8 192.3 212.2 193.4 210.6C194.5 209 195 209 195.6 205.4C196.2 201.8 196.6 197 196.8 189.1C197 181.2 197 163.2 197 158" style="stroke-width:2.37;animation-delay:3.69s"/><path class="tm-s tm-navy" d="M148 198C147.4 197.8 145.4 197.5 144.2 196.9C143 196.3 143.9 197.1 140.8 194.6C137.7 192.1 128.7 184.1 125.6 181.7C122.5 179.3 123.4 180.3 122.5 180C121.6 179.7 121.1 180.6 120.2 180C119.3 179.4 117.6 176.9 117.1 176.3" pathLength="1" style="stroke-width:4.6;--gs:0.8s;--gd:0.17s"/><path class="ray" d="M148 198C147.4 197.8 145.4 197.5 144.2 196.9C143 196.3 143.9 197.1 140.8 194.6C137.7 192.1 128.7 184.1 125.6 181.7C122.5 179.3 123.4 180.3 122.5 180C121.6 179.7 121.1 180.6 120.2 180C119.3 179.4 117.6 176.9 117.1 176.3" style="stroke-width:2.53;animation-delay:4.13s"/><path class="tm-s tm-navy" d="M149 197C148.9 195.2 148.2 189.1 148.2 186C148.2 182.9 148.7 179.5 148.8 178.2" pathLength="1" style="stroke-width:4.3;--gs:0.8s;--gd:0.08s"/><path class="ray" d="M149 197C148.9 195.2 148.2 189.1 148.2 186C148.2 182.9 148.7 179.5 148.8 178.2" style="stroke-width:2.37;animation-delay:4.14s"/><path class="tm-s tm-navy" d="M196 157C194.8 156.6 192.2 156.8 188.9 154.8C185.6 152.8 178.4 146.9 175.9 144.9C173.4 142.9 174.5 143.4 174.2 142.6C173.9 141.8 174.6 140.9 174 140.2C173.4 139.5 171.1 138.5 170.5 138.2" pathLength="1" style="stroke-width:4.6;--gs:0.87s;--gd:0.14s"/><path class="ray" d="M196 157C194.8 156.6 192.2 156.8 188.9 154.8C185.6 152.8 178.4 146.9 175.9 144.9C173.4 142.9 174.5 143.4 174.2 142.6C173.9 141.8 174.6 140.9 174 140.2C173.4 139.5 171.1 138.5 170.5 138.2" style="stroke-width:2.53;animation-delay:4.36s"/><path class="tm-s tm-navy" d="M197 156C197 152.2 197 137.5 197.2 133.3C197.3 129.2 197.9 132.6 197.9 131.1C197.9 129.6 197.4 125.7 197.3 124.6" pathLength="1" style="stroke-width:4.3;--gs:0.87s;--gd:0.14s"/><path class="ray" d="M197 156C197 152.2 197 137.5 197.2 133.3C197.3 129.2 197.9 132.6 197.9 131.1C197.9 129.6 197.4 125.7 197.3 124.6" style="stroke-width:2.37;animation-delay:4.37s"/><circle class="tm-r tm-navy" cx="196.4" cy="115.5" r="9.12" pathLength="1" style="stroke-width:4.5;--gs:1.5s"/><circle class="tm-r tm-navy" cx="162.3" cy="133.9" r="9.25" pathLength="1" style="stroke-width:4.32;--gs:1.51s"/><circle class="tm-r tm-navy" cx="111.6" cy="169.2" r="9" pathLength="1" style="stroke-width:4.32;--gs:1.53s"/><circle class="tm-r tm-navy" cx="148.3" cy="169.1" r="9.12" pathLength="1" style="stroke-width:4.5;--gs:1.37s"/></g><g class="tm-b" style="transform-origin:177px 319px;--sd:2.49s;--sa:-1.6deg"><path class="tm-s tm-grn" d="M177 319C175.2 317 168.5 309.3 165.9 306.9C163.3 304.5 164.3 305.2 161.6 304.4C158.9 303.6 155.6 302.6 149.8 302C144 301.4 130.8 301.2 127 301" pathLength="1" style="stroke-width:4.3;--gs:0.17s;--gd:0.24s"/><path class="ray" d="M177 319C175.2 317 168.5 309.3 165.9 306.9C163.3 304.5 164.3 305.2 161.6 304.4C158.9 303.6 155.6 302.6 149.8 302C144 301.4 130.8 301.2 127 301" style="stroke-width:2.37;animation-delay:2.05s"/><path class="tm-s tm-grn" d="M126 301C125.7 301.2 127.2 302 124.2 302C121.2 302 111.8 301 108.2 301C104.7 301 105.5 301 102.9 302.1C100.4 303.2 96.8 304.9 92.9 307.8C89.1 310.7 84.2 317.6 79.8 319.6C75.4 321.6 68.7 319.8 66.5 319.9" pathLength="1" style="stroke-width:3.1;--gs:0.42s;--gd:0.29s"/><path class="ray" d="M126 301C125.7 301.2 127.2 302 124.2 302C121.2 302 111.8 301 108.2 301C104.7 301 105.5 301 102.9 302.1C100.4 303.2 96.8 304.9 92.9 307.8C89.1 310.7 84.2 317.6 79.8 319.6C75.4 321.6 68.7 319.8 66.5 319.9" style="stroke-width:1.71;animation-delay:2.89s"/><path class="tm-s tm-grn" d="M126 300C125.9 299.5 125.9 297.9 125.6 297.2C125.3 296.5 126.6 297.7 124.4 295.7C122.2 293.7 117.3 285.3 112.2 285C107.1 284.7 98.1 292.1 94 293.8C89.9 295.5 89.6 295 87.4 295C85.2 295 82.1 294.2 81 294" pathLength="1" style="stroke-width:1.1;--gs:0.42s;--gd:0.24s"/><path class="ray" d="M126 300C125.9 299.5 125.9 297.9 125.6 297.2C125.3 296.5 126.6 297.7 124.4 295.7C122.2 293.7 117.3 285.3 112.2 285C107.1 284.7 98.1 292.1 94 293.8C89.9 295.5 89.6 295 87.4 295C85.2 295 82.1 294.2 81 294" style="stroke-width:1.1;animation-delay:2.9s"/><circle class="tm-r tm-grn" cx="57.5" cy="319.7" r="9" pathLength="1" style="stroke-width:3.6;--gs:1.36s"/></g><g class="tm-b" style="transform-origin:190px 302px;--sd:3.32s;--sa:1.6deg"><path class="tm-s tm-mag" d="M190 302C190 301.7 191 302 189.9 300.2C188.8 298.4 184.8 293.2 183.6 291.2C182.4 289.2 183.7 289.8 182.8 288.2C182 286.6 179.6 283.1 178.5 281.6C177.4 280.1 177.4 280.2 176.2 279.4C174.9 278.6 171.9 277.4 171 277" pathLength="1" style="stroke-width:3.1;--gs:0.24s;--gd:0.14s"/><path class="ray" d="M190 302C190 301.7 191 302 189.9 300.2C188.8 298.4 184.8 293.2 183.6 291.2C182.4 289.2 183.7 289.8 182.8 288.2C182 286.6 179.6 283.1 178.5 281.6C177.4 280.1 177.4 280.2 176.2 279.4C174.9 278.6 171.9 277.4 171 277" style="stroke-width:1.71;animation-delay:2.28s"/></g><g class="tm-b" style="transform-origin:202px 204px;--sd:4.15s;--sa:-1.6deg"><path class="tm-s tm-navy" d="M202 204C202.6 202.7 203.1 199.9 205.6 196.4C208.1 192.9 215 185.5 217.1 182.8C219.2 180.1 217.3 181.2 218 180.1C218.7 179 220.9 176.8 221.5 176.1" pathLength="1" style="stroke-width:4.6;--gs:0.66s;--gd:0.15s"/><path class="ray" d="M202 204C202.6 202.7 203.1 199.9 205.6 196.4C208.1 192.9 215 185.5 217.1 182.8C219.2 180.1 217.3 181.2 218 180.1C218.7 179 220.9 176.8 221.5 176.1" style="stroke-width:2.53;animation-delay:3.67s"/><circle class="tm-r tm-navy" cx="227.6" cy="169.2" r="9.25" pathLength="1" style="stroke-width:3.6;--gs:0.85s"/></g><g class="tm-b" style="transform-origin:233px 253px;--sd:4.98s;--sa:1.6deg"><path class="tm-s tm-navy" d="M233 253C232.5 253.5 231.2 256 230.2 256C229.2 256 227.5 253.5 227 253" pathLength="1" style="stroke-width:1.8;--gs:0.4s;--gd:0.04s"/><path class="tm-s tm-navy" d="M233 252C233.8 251.2 236.9 248.8 238.1 247.5C239.3 246.2 239.7 244.6 240 244" pathLength="1" style="stroke-width:4.3;--gs:0.4s;--gd:0.05s"/><path class="tm-s tm-navy" d="M227 252C226.7 251.6 225.6 250.7 225.1 249.5C224.6 248.3 224.2 246.3 224 244.6C223.8 242.9 223.9 241.3 224.2 239.4C224.5 237.5 225.6 235.3 225.9 233.1C226.2 230.9 225.9 227.3 225.9 226.1" pathLength="1" style="stroke-width:4.3;--gs:0.4s;--gd:0.12s"/><path class="ray" d="M227 252C226.7 251.6 225.6 250.7 225.1 249.5C224.6 248.3 224.2 246.3 224 244.6C223.8 242.9 223.9 241.3 224.2 239.4C224.5 237.5 225.6 235.3 225.9 233.1C226.2 230.9 225.9 227.3 225.9 226.1" style="stroke-width:2.37;animation-delay:2.82s"/><path class="tm-s tm-navy" d="M228 252L232 252" pathLength="1" style="stroke-width:1.8;--gs:0.4s;--gd:0.02s"/><path class="tm-s tm-navy" d="M244 245C244.5 244.4 243.1 244.5 247 241.2C250.9 237.9 263.8 228 267.2 225.4" pathLength="1" style="stroke-width:4.6;--gs:0.45s;--gd:0.13s"/><path class="ray" d="M244 245C244.5 244.4 243.1 244.5 247 241.2C250.9 237.9 263.8 228 267.2 225.4" style="stroke-width:2.53;animation-delay:3s"/><circle class="tm-r tm-navy" cx="225.7" cy="217" r="9.12" pathLength="1" style="stroke-width:4.86;--gs:1.08s"/><circle class="tm-r tm-navy" cx="273.7" cy="219.7" r="8.62" pathLength="1" style="stroke-width:4.5;--gs:1.03s"/><circle class="tm-r tm-navy" cx="279.8" cy="251.7" r="8.75" pathLength="1" style="stroke-width:4.68;--gs:0.94s"/></g><g class="tm-b" style="transform-origin:279px 169px;--sd:5.81s;--sa:-1.6deg"><path class="tm-s tm-navy" d="M279 169C278.8 168.2 281.9 169.5 277.9 164.1C273.9 158.7 259.1 143.9 255.1 136.8C251.1 129.7 254.1 124.4 253.6 121.4C253.1 118.4 252.1 119.9 252 118.6C251.9 117.3 252.9 114.6 253.1 113.8" pathLength="1" style="stroke-width:4.3;--gs:0.85s;--gd:0.28s"/><path class="ray" d="M279 169C278.8 168.2 281.9 169.5 277.9 164.1C273.9 158.7 259.1 143.9 255.1 136.8C251.1 129.7 254.1 124.4 253.6 121.4C253.1 118.4 252.1 119.9 252 118.6C251.9 117.3 252.9 114.6 253.1 113.8" style="stroke-width:2.37;animation-delay:4.29s"/><circle class="tm-r tm-navy" cx="255.5" cy="105.1" r="9" pathLength="1" style="stroke-width:4.68;--gs:1.6s"/></g><g class="tm-b" style="transform-origin:316px 303px;--sd:0.64s;--sa:1.6deg"><path class="tm-s tm-mag" d="M316 303C316.5 302.6 317.6 302.7 318.9 300.9C320.2 299.1 323.1 293.5 324 292" pathLength="1" style="stroke-width:2.7;--gs:0.22s;--gd:0.06s"/></g><g class="tm-b" style="transform-origin:318px 215px;--sd:1.47s;--sa:-1.6deg"><path class="tm-s tm-navy" d="M318 215C317.1 213.4 313.8 208.1 312.6 205.6C311.4 203.1 311.3 200.9 311 200" pathLength="1" style="stroke-width:4.9;--gs:0.68s;--gd:0.07s"/><path class="ray" d="M318 215C317.1 213.4 313.8 208.1 312.6 205.6C311.4 203.1 311.3 200.9 311 200" style="stroke-width:2.7;animation-delay:3.74s"/><path class="tm-s tm-navy" d="M311 199C311.1 198.5 311.6 202 311.8 195.8C312 189.6 312 168.3 312.2 162C312.4 155.7 312.9 158.7 313 158" pathLength="1" style="stroke-width:4.3;--gs:0.76s;--gd:0.18s"/><path class="ray" d="M311 199C311.1 198.5 311.6 202 311.8 195.8C312 189.6 312 168.3 312.2 162C312.4 155.7 312.9 158.7 313 158" style="stroke-width:2.37;animation-delay:4.01s"/><path class="tm-s tm-navy" d="M310 199C309.3 198.8 308.4 199.8 306 197.8C303.6 195.8 299.1 190.7 295.9 186.9C292.7 183.1 288.4 178.1 286.6 175.1C284.8 172.1 285.3 170 285 169" pathLength="1" style="stroke-width:4.6;--gs:0.76s;--gd:0.18s"/><path class="ray" d="M310 199C309.3 198.8 308.4 199.8 306 197.8C303.6 195.8 299.1 190.7 295.9 186.9C292.7 183.1 288.4 178.1 286.6 175.1C284.8 172.1 285.3 170 285 169" style="stroke-width:2.53;animation-delay:4.02s"/><path class="tm-s tm-navy" d="M314 157C315 156.7 317.1 156.7 319.9 155.1C322.6 153.5 327.3 150 330.5 147.4C333.7 144.8 337.7 140.9 339.1 139.6" pathLength="1" style="stroke-width:4.6;--gs:0.94s;--gd:0.13s"/><path class="ray" d="M314 157C315 156.7 317.1 156.7 319.9 155.1C322.6 153.5 327.3 150 330.5 147.4C333.7 144.8 337.7 140.9 339.1 139.6" style="stroke-width:2.53;animation-delay:4.6s"/><path class="tm-s tm-navy" d="M313 156C312.8 154.4 312 150.6 312 146.4C312 142.2 312.8 134.7 312.9 131.1C312.9 127.5 312.4 125.7 312.3 124.6" pathLength="1" style="stroke-width:4.3;--gs:0.95s;--gd:0.14s"/><path class="ray" d="M313 156C312.8 154.4 312 150.6 312 146.4C312 142.2 312.8 134.7 312.9 131.1C312.9 127.5 312.4 125.7 312.3 124.6" style="stroke-width:2.37;animation-delay:4.62s"/><path class="tm-s tm-navy" d="M339.1 139.5C338.2 140.2 334.8 143.6 334 143.9C333.2 144.2 333.7 142.5 334.4 141.6C335.1 140.7 337.7 139.2 338.4 138.7" pathLength="1" style="stroke-width:2.4;--gs:1.03s;--gd:0.06s"/><path class="ray" d="M339.1 139.5C338.2 140.2 334.8 143.6 334 143.9C333.2 144.2 333.7 142.5 334.4 141.6C335.1 140.7 337.7 139.2 338.4 138.7" style="stroke-width:1.32;animation-delay:4.89s"/><circle class="tm-r tm-navy" cx="311.4" cy="115.5" r="9.12" pathLength="1" style="stroke-width:4.5;--gs:1.57s"/><circle class="tm-r tm-navy" cx="345.7" cy="133.8" r="8.75" pathLength="1" style="stroke-width:4.68;--gs:1.6s"/></g><g class="tm-b" style="transform-origin:324px 215px;--sd:2.3s;--sa:1.6deg"><path class="tm-s tm-navy" d="M324 215C324.1 215.8 324 218.2 324.7 219.8C325.4 221.4 326.4 222.6 328.1 224.5C329.8 226.4 332.9 229.8 334.7 231.2C336.5 232.5 338.2 232.7 339.2 232.6C340.2 232.5 340.1 233 340.9 230.4C341.7 227.8 341.1 221.5 344 216.8C346.9 212.1 355.5 205.3 358.2 202.3C360.9 199.3 359.7 199.6 360 199" pathLength="1" style="stroke-width:4.6;--gs:0.69s;--gd:0.29s"/><path class="ray" d="M324 215C324.1 215.8 324 218.2 324.7 219.8C325.4 221.4 326.4 222.6 328.1 224.5C329.8 226.4 332.9 229.8 334.7 231.2C336.5 232.5 338.2 232.7 339.2 232.6C340.2 232.5 340.1 233 340.9 230.4C341.7 227.8 341.1 221.5 344 216.8C346.9 212.1 355.5 205.3 358.2 202.3C360.9 199.3 359.7 199.6 360 199" style="stroke-width:2.53;animation-delay:3.77s"/><path class="tm-s tm-navy" d="M361 198C361.8 197.8 364.1 197.6 365.6 196.9C367.1 196.2 366.8 196.6 370.1 193.9C373.4 191.2 382.7 183.1 385.5 180.5C388.3 177.9 386.6 179.4 386.8 178.5C387.1 177.6 386.5 176.1 387 175.2C387.5 174.3 389.5 173.6 390 173.3" pathLength="1" style="stroke-width:4.3;--gs:0.84s;--gd:0.17s"/><path class="ray" d="M361 198C361.8 197.8 364.1 197.6 365.6 196.9C367.1 196.2 366.8 196.6 370.1 193.9C373.4 191.2 382.7 183.1 385.5 180.5C388.3 177.9 386.6 179.4 386.8 178.5C387.1 177.6 386.5 176.1 387 175.2C387.5 174.3 389.5 173.6 390 173.3" style="stroke-width:2.37;animation-delay:4.26s"/><path class="tm-s tm-navy" d="M360 197C359.8 196.2 359.1 194.3 359 192.2C358.9 190.1 359.9 186 359.7 184.2C359.5 182.4 358.2 182.8 358 181.6C357.8 180.4 358.6 177.9 358.7 177.2" pathLength="1" style="stroke-width:4.3;--gs:0.84s;--gd:0.09s"/><path class="ray" d="M360 197C359.8 196.2 359.1 194.3 359 192.2C358.9 190.1 359.9 186 359.7 184.2C359.5 182.4 358.2 182.8 358 181.6C357.8 180.4 358.6 177.9 358.7 177.2" style="stroke-width:2.37;animation-delay:4.27s"/><circle class="tm-r tm-navy" cx="360.4" cy="168.4" r="9" pathLength="1" style="stroke-width:4.32;--gs:1.43s"/><circle class="tm-r tm-navy" cx="398" cy="168.9" r="9.12" pathLength="1" style="stroke-width:3.78;--gs:1.02s"/></g><g class="tm-b" style="transform-origin:325px 287px;--sd:3.13s;--sa:-1.6deg"><path class="tm-s tm-mag" d="M325 287C326.5 285.6 332.1 280.1 334.1 278.4C336.1 276.7 336.5 277.2 337 277" pathLength="1" style="stroke-width:2.7;--gs:0.3s;--gd:0.07s"/><path class="ray" d="M325 287C326.5 285.6 332.1 280.1 334.1 278.4C336.1 276.7 336.5 277.2 337 277" style="stroke-width:1.49;animation-delay:2.48s"/><path class="tm-s tm-mag" d="M339 274C342.1 271.1 353.9 260 357.8 256.4C361.7 252.8 360.7 253.7 362.6 252.6C364.5 251.5 367.9 250.4 369 250" pathLength="1" style="stroke-width:3.1;--gs:0.38s;--gd:0.17s"/><path class="ray" d="M339 274C342.1 271.1 353.9 260 357.8 256.4C361.7 252.8 360.7 253.7 362.6 252.6C364.5 251.5 367.9 250.4 369 250" style="stroke-width:1.71;animation-delay:2.75s"/><path class="tm-s tm-mag" d="M369 250C370.4 250.2 372.2 250.9 377.1 251C382 251.1 394.8 250.5 398.3 250.4" pathLength="1" style="stroke-width:2.7;--gs:0.55s;--gd:0.13s"/><path class="ray" d="M369 250C370.4 250.2 372.2 250.9 377.1 251C382 251.1 394.8 250.5 398.3 250.4" style="stroke-width:1.49;animation-delay:3.3s"/><path class="tm-s tm-mag" d="M369 250C369.3 249.3 370 246.9 370.6 245.8C371.2 244.8 367.5 248.3 372.7 243.7C377.9 239.1 396.1 222.4 401.8 218C407.5 213.6 403.2 217.2 406.8 217.1C410.4 217 420.9 217.2 423.7 217.2" pathLength="1" style="stroke-width:3.1;--gs:0.55s;--gd:0.3s"/><path class="ray" d="M369 250C369.3 249.3 370 246.9 370.6 245.8C371.2 244.8 367.5 248.3 372.7 243.7C377.9 239.1 396.1 222.4 401.8 218C407.5 213.6 403.2 217.2 406.8 217.1C410.4 217 420.9 217.2 423.7 217.2" style="stroke-width:1.71;animation-delay:3.3s"/><circle class="tm-r tm-mag" cx="432.9" cy="217.7" r="9.25" pathLength="1" style="stroke-width:2.52;--gs:1.51s"/><circle class="tm-r tm-mag" cx="407.5" cy="251.3" r="9.25" pathLength="1" style="stroke-width:2.52;--gs:1.35s"/></g><g class="tm-b" style="transform-origin:328px 301px;--sd:3.96s;--sa:1.6deg"><path class="tm-s tm-navy" d="M328 301C327.8 300.5 326.8 299.9 327 298.1C327.2 296.3 328.7 291.4 329 290" pathLength="1" style="stroke-width:2.7;--gs:0.24s;--gd:0.05s"/></g><g class="tm-b" style="transform-origin:330px 319px;--sd:4.79s;--sa:-1.6deg"><path class="tm-s tm-grn" d="M330 319C330.4 318.9 331.3 319 332.1 318.6C332.9 318.2 332 319.2 334.6 316.4C337.2 313.6 339.7 304.7 347.8 302C355.9 299.3 377.1 300.3 383 300" pathLength="1" style="stroke-width:4.3;--gs:0.16s;--gd:0.26s"/><path class="ray" d="M330 319C330.4 318.9 331.3 319 332.1 318.6C332.9 318.2 332 319.2 334.6 316.4C337.2 313.6 339.7 304.7 347.8 302C355.9 299.3 377.1 300.3 383 300" style="stroke-width:2.37;animation-delay:2.04s"/><path class="tm-s tm-grn" d="M383 300C383.4 300.1 380.9 300.5 385.4 300.8C389.9 301.1 402.4 298.7 409.8 301.8C417.2 304.9 424.6 316.7 429.9 319.6C435.2 322.5 439.8 319.4 441.8 319.3" pathLength="1" style="stroke-width:4;--gs:0.43s;--gd:0.29s"/><path class="ray" d="M383 300C383.4 300.1 380.9 300.5 385.4 300.8C389.9 301.1 402.4 298.7 409.8 301.8C417.2 304.9 424.6 316.7 429.9 319.6C435.2 322.5 439.8 319.4 441.8 319.3" style="stroke-width:2.2;animation-delay:2.91s"/><path class="tm-s tm-grn" d="M383 300C383.3 299.2 382.7 297.8 384.9 295.3C387.1 292.8 394.1 286.7 396 285" pathLength="1" style="stroke-width:4;--gs:0.43s;--gd:0.09s"/><path class="ray" d="M383 300C383.3 299.2 382.7 297.8 384.9 295.3C387.1 292.8 394.1 286.7 396 285" style="stroke-width:2.2;animation-delay:2.91s"/><path class="tm-s tm-grn" d="M397 285C400.2 286.5 412.2 292.3 416.5 294C420.8 295.7 420.5 295 422.6 295C424.7 295 427.9 294.2 429 294" pathLength="1" style="stroke-width:1.1;--gs:0.51s;--gd:0.15s"/><path class="ray" d="M397 285C400.2 286.5 412.2 292.3 416.5 294C420.8 295.7 420.5 295 422.6 295C424.7 295 427.9 294.2 429 294" style="stroke-width:1.1;animation-delay:3.2s"/><path class="tm-s tm-navy" d="M399 284C399.6 283.9 401.8 283.2 402.9 283.2C404 283.2 404.8 284.1 405.8 283.9C406.8 283.7 408.5 282.3 409 282" pathLength="1" style="stroke-width:1.1;--gs:0.53s;--gd:0.05s"/><path class="tm-s tm-navy" d="M410 282L441.5 281.5" pathLength="1" style="stroke-width:5.9;--gs:0.63s;--gd:0.14s"/><path class="ray" d="M410 282L441.5 281.5" style="stroke-width:3.25;animation-delay:3.58s"/><circle class="tm-r tm-navy" cx="450.7" cy="282.1" r="9.25" pathLength="1" style="stroke-width:5.04;--gs:1.23s"/><circle class="tm-r tm-grn" cx="450.9" cy="320" r="9.12" pathLength="1" style="stroke-width:3.78;--gs:1.27s"/></g><g class="tm-b" style="transform-origin:23px 288px;--sd:5.62s;--sa:2.4deg"><path class="tm-s tm-sb" d="M23 288C22.9 287.5 23 286.1 22.2 285.2C21.4 284.3 18.9 283.4 18 282.7C17.1 282 17.2 281.3 17 281" pathLength="1" style="stroke-width:1.5;--gs:1.01s;--gd:0.04s"/><g class="tm-k" style="transform-origin:23.5px 276.7px;--gs:0.97s;--kd:2.5s"><path d="M23.5 265.2L24.64 273.94L27.97 272.23L26.26 275.56L35 276.7L26.26 277.84L27.97 281.17L24.64 279.46L23.5 288.2L22.36 279.46L19.03 281.17L20.74 277.84L12 276.7L20.74 275.56L19.03 272.23L22.36 273.94Z"/><circle cx="23.5" cy="276.7" r="2.8"/></g></g><g class="tm-b" style="transform-origin:80px 295px;--sd:0.45s;--sa:-2.4deg"><path class="tm-s tm-sg" d="M80 295C79.6 294.7 78.9 293.6 77.8 293.1C76.7 292.6 74.8 292.5 73.5 291.8C72.2 291.1 70.6 289.5 70 289" pathLength="1" style="stroke-width:1.5;--gs:0.66s;--gd:0.05s"/></g><g class="tm-b" style="transform-origin:146px 306px;--sd:1.28s;--sa:2.4deg"><path class="tm-s tm-sb" d="M146 306C144.9 306.1 141.3 306 139.6 306.4C137.9 306.8 137.7 306.9 135.7 308.4C133.7 309.9 130.6 312.3 127.6 315.4C124.6 318.5 120.7 324.2 117.9 326.9C115.1 329.6 113.3 330.5 111 331.7C108.7 332.9 106.1 333.5 103.8 333.9C101.5 334.3 98.1 334 97 334" pathLength="1" style="stroke-width:1.5;--gs:0.33s;--gd:0.26s"/><path class="ray" d="M146 306C144.9 306.1 141.3 306 139.6 306.4C137.9 306.8 137.7 306.9 135.7 308.4C133.7 309.9 130.6 312.3 127.6 315.4C124.6 318.5 120.7 324.2 117.9 326.9C115.1 329.6 113.3 330.5 111 331.7C108.7 332.9 106.1 333.5 103.8 333.9C101.5 334.3 98.1 334 97 334" style="stroke-width:1.1;animation-delay:2.59s"/></g><g class="tm-b" style="transform-origin:146px 215px;--sd:2.11s;--sa:-2.4deg"><path class="tm-s tm-sg" d="M146 215C144.8 214.2 141.5 211.3 138.8 209.9C136.1 208.5 132.9 207.9 130 206.5C127.1 205.1 124.5 203.8 121.6 201.4C118.7 199 115.1 195.3 112.8 192.1C110.5 188.9 108.8 183.7 108 182" pathLength="1" style="stroke-width:1.5;--gs:0.74s;--gd:0.23s"/><path class="ray" d="M146 215C144.8 214.2 141.5 211.3 138.8 209.9C136.1 208.5 132.9 207.9 130 206.5C127.1 205.1 124.5 203.8 121.6 201.4C118.7 199 115.1 195.3 112.8 192.1C110.5 188.9 108.8 183.7 108 182" style="stroke-width:1.1;animation-delay:3.94s"/></g><g class="tm-b" style="transform-origin:165px 268px;--sd:2.94s;--sa:2.4deg"><path class="tm-s tm-sg" d="M165 268C163.6 267.7 159.1 266.5 156.7 266.2C154.3 265.9 153.2 265.8 150.4 266.1C147.6 266.5 143.7 267.2 139.9 268.3C136.1 269.4 131.4 271.9 127.6 272.7C123.8 273.5 119.9 273 116.9 272.9C113.9 272.8 111.8 272.4 109.6 271.9C107.4 271.4 106.1 270.9 104 269.7C101.9 268.5 99 266.6 97.1 264.9C95.2 263.2 94.9 262.8 92.6 259.4C90.3 256 86.3 248.4 83.4 244.6C80.5 240.8 78.2 239 75.4 236.6C72.6 234.2 70.1 231.9 66.5 230.2C62.9 228.5 57.8 227.1 53.8 226.2C49.8 225.3 45 225.1 42.6 225C40.2 224.9 40 225 39.4 225.6C38.8 226.2 39.3 227.7 38.9 228.6C38.5 229.5 37.3 230.6 37 231" pathLength="1" style="stroke-width:1.5;--gs:0.43s;--gd:0.66s"/><path class="ray" d="M165 268C163.6 267.7 159.1 266.5 156.7 266.2C154.3 265.9 153.2 265.8 150.4 266.1C147.6 266.5 143.7 267.2 139.9 268.3C136.1 269.4 131.4 271.9 127.6 272.7C123.8 273.5 119.9 273 116.9 272.9C113.9 272.8 111.8 272.4 109.6 271.9C107.4 271.4 106.1 270.9 104 269.7C101.9 268.5 99 266.6 97.1 264.9C95.2 263.2 94.9 262.8 92.6 259.4C90.3 256 86.3 248.4 83.4 244.6C80.5 240.8 78.2 239 75.4 236.6C72.6 234.2 70.1 231.9 66.5 230.2C62.9 228.5 57.8 227.1 53.8 226.2C49.8 225.3 45 225.1 42.6 225C40.2 224.9 40 225 39.4 225.6C38.8 226.2 39.3 227.7 38.9 228.6C38.5 229.5 37.3 230.6 37 231" style="stroke-width:1.1;animation-delay:2.91s"/><g class="tm-k" style="transform-origin:33.3px 226.1px;--gs:1.09s;--kd:2.1s"><path d="M33.3 218.05L34.1 224.17L36.43 222.97L35.23 225.3L41.35 226.1L35.23 226.9L36.43 229.23L34.1 228.03L33.3 234.15L32.5 228.03L30.17 229.23L31.37 226.9L25.25 226.1L31.37 225.3L30.17 222.97L32.5 224.17Z"/><circle cx="33.3" cy="226.1" r="1.96"/></g></g><g class="tm-b" style="transform-origin:177px 216px;--sd:3.77s;--sa:-2.4deg"><path class="tm-s tm-sg" d="M177 216C176.2 214.7 175.3 211.8 172.1 208.3C168.9 204.8 160.8 197.8 157.9 194.9C155.1 192 155.5 191.7 155 191" pathLength="1" style="stroke-width:2;--gs:0.69s;--gd:0.15s"/><path class="ray" d="M177 216C176.2 214.7 175.3 211.8 172.1 208.3C168.9 204.8 160.8 197.8 157.9 194.9C155.1 192 155.5 191.7 155 191" style="stroke-width:1.1;animation-delay:3.77s"/></g><g class="tm-b" style="transform-origin:181px 292px;--sd:4.6s;--sa:2.4deg"><path class="tm-s tm-sg" d="M181 292C180.7 291.5 180 289.8 178.9 289.2C177.8 288.6 177.1 288.3 174.4 288.1C171.7 287.9 166.6 287.7 162.8 288.2C159 288.7 154.4 290.7 151.8 291C149.2 291.3 147.8 290.2 147 290" pathLength="1" style="stroke-width:1.5;--gs:0.29s;--gd:0.16s"/><path class="ray" d="M181 292C180.7 291.5 180 289.8 178.9 289.2C177.8 288.6 177.1 288.3 174.4 288.1C171.7 287.9 166.6 287.7 162.8 288.2C159 288.7 154.4 290.7 151.8 291C149.2 291.3 147.8 290.2 147 290" style="stroke-width:1.1;animation-delay:2.48s"/><circle class="tm-d" cx="144.5" cy="286.5" r="3.5" style="transform-origin:144.5px 286.5px;--gs:0.47s"/></g><g class="tm-b" style="transform-origin:185px 217px;--sd:5.43s;--sa:-2.4deg"><path class="tm-s tm-sb" d="M185 217C184.8 213.9 184.3 202.3 183.8 198.2C183.3 194.1 182.9 194.8 182 192.6C181.1 190.4 179.8 187.3 178.1 185.2C176.4 183.1 173 180.9 172 180" pathLength="1" style="stroke-width:1.5;--gs:0.68s;--gd:0.18s"/><path class="ray" d="M185 217C184.8 213.9 184.3 202.3 183.8 198.2C183.3 194.1 182.9 194.8 182 192.6C181.1 190.4 179.8 187.3 178.1 185.2C176.4 183.1 173 180.9 172 180" style="stroke-width:1.1;animation-delay:3.76s"/><circle class="tm-d" cx="168.5" cy="177.5" r="3.5" style="transform-origin:168.5px 177.5px;--gs:0.88s"/></g><g class="tm-b" style="transform-origin:188px 313.7px;--sd:0.26s;--sa:2.4deg"><path class="tm-s tm-sb" d="M188 313.7C183.3 312.4 165.4 307.5 159.9 306.2C154.4 304.9 155.8 306 155 306" pathLength="1" style="stroke-width:1.5;--gs:0.15s;--gd:0.15s"/><path class="ray" d="M188 313.7C183.3 312.4 165.4 307.5 159.9 306.2C154.4 304.9 155.8 306 155 306" style="stroke-width:1.1;animation-delay:2s"/><circle class="tm-d" cx="183.1" cy="306.3" r="4.3" style="transform-origin:183.1px 306.3px;--gs:0.22s"/></g><g class="tm-b" style="transform-origin:211.1px 319.2px;--sd:1.09s;--sa:-2.4deg"><path class="tm-s tm-sy" d="M211.1 319.2C212.5 318.9 218.1 317.9 219.6 317.4C221.1 316.9 220.2 316.7 219.8 316C219.4 315.3 217.5 313.5 217 313" pathLength="1" style="stroke-width:2;--gs:0.15s;--gd:0.06s"/><path class="ray" d="M211.1 319.2C212.5 318.9 218.1 317.9 219.6 317.4C221.1 316.9 220.2 316.7 219.8 316C219.4 315.3 217.5 313.5 217 313" style="stroke-width:1.1;animation-delay:2s"/><path class="tm-s tm-sy" d="M217 323.2C217 321.2 217.3 315 216.9 311.5C216.5 308 215.7 305 214.6 302.4C213.5 299.8 211.1 297.4 210.2 295.8C209.3 294.2 210.3 294.1 209.4 292.8C208.5 291.5 205.7 288.8 205 288" pathLength="1" style="stroke-width:2;--gs:0.15s;--gd:0.17s"/><path class="ray" d="M217 323.2C217 321.2 217.3 315 216.9 311.5C216.5 308 215.7 305 214.6 302.4C213.5 299.8 211.1 297.4 210.2 295.8C209.3 294.2 210.3 294.1 209.4 292.8C208.5 291.5 205.7 288.8 205 288" style="stroke-width:1.1;animation-delay:2s"/><path class="tm-s tm-sy" d="M212.1 322.7C212.6 321.4 214.3 316.8 215.1 315.2C215.9 313.6 216.7 313.4 217 313" pathLength="1" style="stroke-width:1.5;--gs:0.15s;--gd:0.05s"/><path class="tm-s tm-sg" d="M212.7 325.6C212.2 323.7 210.8 317.3 209.8 314C208.8 310.7 208.5 309 206.5 306C204.5 303 201.1 298.9 198 296.2C194.9 293.5 189.6 291.1 187.8 289.8C186 288.5 186.9 288.6 187.1 288.1C187.3 287.6 188.7 287.2 189 287" pathLength="1" style="stroke-width:2;--gs:0.15s;--gd:0.22s"/><path class="ray" d="M212.7 325.6C212.2 323.7 210.8 317.3 209.8 314C208.8 310.7 208.5 309 206.5 306C204.5 303 201.1 298.9 198 296.2C194.9 293.5 189.6 291.1 187.8 289.8C186 288.5 186.9 288.6 187.1 288.1C187.3 287.6 188.7 287.2 189 287" style="stroke-width:1.1;animation-delay:2s"/><path class="tm-s tm-sy" d="M204 287C203.4 287 203 287.9 200.6 286.9C198.2 285.9 195.1 283 189.8 280.9C184.5 278.8 172.5 275.1 169 274" pathLength="1" style="stroke-width:2;--gs:0.31s;--gd:0.16s"/><path class="ray" d="M204 287C203.4 287 203 287.9 200.6 286.9C198.2 285.9 195.1 283 189.8 280.9C184.5 278.8 172.5 275.1 169 274" style="stroke-width:1.1;animation-delay:2.54s"/><path class="tm-s tm-sg" d="M205 286C204.7 285.3 204.6 283.4 203.4 281.8C202.2 280.2 200 277.9 198.1 276.3C196.2 274.7 195.1 273.6 191.9 272.2C188.7 270.8 181.2 268.7 179 268" pathLength="1" style="stroke-width:2;--gs:0.32s;--gd:0.14s"/><path class="ray" d="M205 286C204.7 285.3 204.6 283.4 203.4 281.8C202.2 280.2 200 277.9 198.1 276.3C196.2 274.7 195.1 273.6 191.9 272.2C188.7 270.8 181.2 268.7 179 268" style="stroke-width:1.1;animation-delay:2.54s"/><path class="tm-s tm-sy" d="M168 274C166.9 274.3 164.2 275.4 161.6 275.8C159 276.2 157.3 275.4 152.4 276.2C147.5 277 137.6 280 132.2 280.8C126.8 281.6 123.7 281.1 119.9 280.9C116.1 280.7 113.6 280.8 109.2 279.8C104.8 278.8 97.4 276.4 93.5 274.8C89.6 273.2 89.1 272.7 85.6 270.4C82.1 268.1 76.3 263.1 72.5 261.2C68.7 259.3 66.8 258.7 62.9 259C58.9 259.3 53.8 260.9 48.8 263.1C43.8 265.3 35.8 270.4 32.9 272.2C30 274 31.7 272.9 31.4 274C31.1 275.1 31.3 277.6 30.9 279.1C30.5 280.6 29.3 282.4 29 283" pathLength="1" style="stroke-width:2;--gs:0.39s;--gd:0.68s"/><path class="ray" d="M168 274C166.9 274.3 164.2 275.4 161.6 275.8C159 276.2 157.3 275.4 152.4 276.2C147.5 277 137.6 280 132.2 280.8C126.8 281.6 123.7 281.1 119.9 280.9C116.1 280.7 113.6 280.8 109.2 279.8C104.8 278.8 97.4 276.4 93.5 274.8C89.6 273.2 89.1 272.7 85.6 270.4C82.1 268.1 76.3 263.1 72.5 261.2C68.7 259.3 66.8 258.7 62.9 259C58.9 259.3 53.8 260.9 48.8 263.1C43.8 265.3 35.8 270.4 32.9 272.2C30 274 31.7 272.9 31.4 274C31.1 275.1 31.3 277.6 30.9 279.1C30.5 280.6 29.3 282.4 29 283" style="stroke-width:1.1;animation-delay:2.8s"/><path class="tm-s tm-sg" d="M174 266L172 253" pathLength="1" style="stroke-width:2;--gs:0.45s;--gd:0.06s"/><path class="tm-s tm-sg" d="M178 267L176 255" pathLength="1" style="stroke-width:2;--gs:0.46s;--gd:0.05s"/><path class="tm-s tm-sb" d="M172 252C171.4 251.5 170.3 250.1 168.5 249.2C166.7 248.3 164.3 248.1 161 246.5C157.7 244.9 152.8 242.4 148.9 239.8C145 237.2 141.2 234.7 137.4 231.2C133.6 227.7 130.7 224.8 126 218.6C121.3 212.4 113.2 199.5 109.1 194.2C105 188.9 104.5 189.1 101.5 186.8C98.5 184.6 93.2 182.2 91 180.7C88.8 179.2 88.5 178.4 88 178" pathLength="1" style="stroke-width:2;--gs:0.51s;--gd:0.5s"/><path class="ray" d="M172 252C171.4 251.5 170.3 250.1 168.5 249.2C166.7 248.3 164.3 248.1 161 246.5C157.7 244.9 152.8 242.4 148.9 239.8C145 237.2 141.2 234.7 137.4 231.2C133.6 227.7 130.7 224.8 126 218.6C121.3 212.4 113.2 199.5 109.1 194.2C105 188.9 104.5 189.1 101.5 186.8C98.5 184.6 93.2 182.2 91 180.7C88.8 179.2 88.5 178.4 88 178" style="stroke-width:1.1;animation-delay:3.17s"/><path class="tm-s tm-sy" d="M177 254C177.4 254.1 176.9 253.2 179.5 254.4C182.1 255.6 188.4 258.4 192.5 260.9C196.6 263.3 200.6 266.2 204 269.1C207.4 272 210.8 275.6 213.2 278.4C215.6 281.2 216.5 281.6 218.4 285.8C220.3 290 222.9 300.4 224.4 303.4C225.9 306.4 226.8 304.1 227.4 303.6C228 303.1 228.2 303.6 228 300.4C227.8 297.2 226.7 288.2 225.9 284.4C225.1 280.6 224.9 280.3 223.4 277.8C221.9 275.3 219.4 271.9 217 269.4C214.6 266.9 211.7 264.8 208.9 262.9C206.2 261 205.8 260.5 200.5 258.2C195.2 255.9 180.9 250.5 177 249" pathLength="1" style="stroke-width:2;--gs:0.51s;--gd:0.68s"/><path class="ray" d="M177 254C177.4 254.1 176.9 253.2 179.5 254.4C182.1 255.6 188.4 258.4 192.5 260.9C196.6 263.3 200.6 266.2 204 269.1C207.4 272 210.8 275.6 213.2 278.4C215.6 281.2 216.5 281.6 218.4 285.8C220.3 290 222.9 300.4 224.4 303.4C225.9 306.4 226.8 304.1 227.4 303.6C228 303.1 228.2 303.6 228 300.4C227.8 297.2 226.7 288.2 225.9 284.4C225.1 280.6 224.9 280.3 223.4 277.8C221.9 275.3 219.4 271.9 217 269.4C214.6 266.9 211.7 264.8 208.9 262.9C206.2 261 205.8 260.5 200.5 258.2C195.2 255.9 180.9 250.5 177 249" style="stroke-width:1.1;animation-delay:3.19s"/><path class="tm-s tm-sy" d="M176 249C175.1 248.6 173.2 248.4 170.5 246.8C167.8 245.2 162.7 242 159.5 239.3C156.3 236.7 153.1 233.5 151.2 230.9C149.3 228.3 148.5 225.2 148 224" pathLength="1" style="stroke-width:2;--gs:0.53s;--gd:0.17s"/><path class="ray" d="M176 249C175.1 248.6 173.2 248.4 170.5 246.8C167.8 245.2 162.7 242 159.5 239.3C156.3 236.7 153.1 233.5 151.2 230.9C149.3 228.3 148.5 225.2 148 224" style="stroke-width:1.1;animation-delay:3.23s"/><circle class="tm-d" cx="148.8" cy="219.3" r="4" style="transform-origin:148.8px 219.3px;--gs:0.72s"/><circle class="tm-d" cx="228.4" cy="309.5" r="4.6" style="transform-origin:228.4px 309.5px;--gs:0.16s"/><g class="tm-k" style="transform-origin:80px 180px;--gs:1.05s;--kd:2s"><path d="M80 167.35L81.26 176.96L84.92 175.08L83.04 178.74L92.65 180L83.04 181.26L84.92 184.92L81.26 183.04L80 192.65L78.74 183.04L75.08 184.92L76.96 181.26L67.35 180L76.96 178.74L75.08 175.08L78.74 176.96Z"/><circle cx="80" cy="180" r="3.08"/></g></g><g class="tm-b" style="transform-origin:245.9px 304.3px;--sd:1.92s;--sa:2.4deg"><path class="tm-s tm-sg" d="M245.9 304.3C246.2 303.2 247.5 300.1 247.8 297.6C248.1 295.1 248.5 292.8 247.8 289.4C247.1 286 245 280.2 243.5 277C242 273.8 242.3 273.8 238.9 270.1C235.5 266.4 227.6 259.5 223.1 254.9C218.6 250.3 215.2 246.1 212.2 242.4C209.2 238.7 206.6 235.1 205.2 232.5C203.8 229.9 204.2 227.9 204 227" pathLength="1" style="stroke-width:2;--gs:0.15s;--gd:0.4s"/><path class="ray" d="M245.9 304.3C246.2 303.2 247.5 300.1 247.8 297.6C248.1 295.1 248.5 292.8 247.8 289.4C247.1 286 245 280.2 243.5 277C242 273.8 242.3 273.8 238.9 270.1C235.5 266.4 227.6 259.5 223.1 254.9C218.6 250.3 215.2 246.1 212.2 242.4C209.2 238.7 206.6 235.1 205.2 232.5C203.8 229.9 204.2 227.9 204 227" style="stroke-width:1.1;animation-delay:2s"/><path class="tm-s tm-sy" d="M203 226C202.7 225.4 201.6 224.8 201.1 222.6C200.6 220.4 200.2 216.1 200 213C199.8 209.9 199.8 207.6 200.2 203.8C200.6 200 201 194.3 202.2 190.1C203.4 185.9 205.4 181.9 207.4 178.4C209.4 174.9 213.1 171.3 214.4 169.2C215.7 167.1 214.9 166.5 215 166" pathLength="1" style="stroke-width:1.5;--gs:0.56s;--gd:0.28s"/><path class="ray" d="M203 226C202.7 225.4 201.6 224.8 201.1 222.6C200.6 220.4 200.2 216.1 200 213C199.8 209.9 199.8 207.6 200.2 203.8C200.6 200 201 194.3 202.2 190.1C203.4 185.9 205.4 181.9 207.4 178.4C209.4 174.9 213.1 171.3 214.4 169.2C215.7 167.1 214.9 166.5 215 166" style="stroke-width:1.1;animation-delay:3.34s"/><path class="tm-s tm-sb" d="M204 225C204.7 223.2 205.3 218.4 208.2 213.9C211.1 209.4 218.5 202.1 221.6 198.2C224.7 194.3 225.5 193 226.8 190.5C228.1 188 228.6 184.5 229.3 183.1C230 181.7 230.7 182.2 231 182" pathLength="1" style="stroke-width:2;--gs:0.56s;--gd:0.22s"/><path class="ray" d="M204 225C204.7 223.2 205.3 218.4 208.2 213.9C211.1 209.4 218.5 202.1 221.6 198.2C224.7 194.3 225.5 193 226.8 190.5C228.1 188 228.6 184.5 229.3 183.1C230 181.7 230.7 182.2 231 182" style="stroke-width:1.1;animation-delay:3.35s"/><circle class="tm-d" cx="231.8" cy="170.8" r="4" style="transform-origin:231.8px 170.8px;--gs:0.84s"/></g><g class="tm-b" style="transform-origin:246.2px 312.2px;--sd:2.75s;--sa:-2.4deg"><path class="tm-s tm-sb" d="M246.2 312.2C244.7 310.8 239.1 308.5 237.2 303.5C235.3 298.5 235.8 287 234.8 282.2C233.8 277.4 233.3 277.8 231.2 274.9C229.1 272 225.5 267.4 222.4 264.6C219.3 261.8 216 260 212.6 258C209.2 256 205.3 254.9 201.8 252.5C198.3 250.1 193.8 245.6 191.7 243.5C189.5 241.4 189.8 241.5 188.9 239.8C188 238.1 186.9 236.2 186.4 233.4C185.9 230.6 186.1 224.7 186 223" pathLength="1" style="stroke-width:1.5;--gs:0.15s;--gd:0.5s"/><path class="ray" d="M246.2 312.2C244.7 310.8 239.1 308.5 237.2 303.5C235.3 298.5 235.8 287 234.8 282.2C233.8 277.4 233.3 277.8 231.2 274.9C229.1 272 225.5 267.4 222.4 264.6C219.3 261.8 216 260 212.6 258C209.2 256 205.3 254.9 201.8 252.5C198.3 250.1 193.8 245.6 191.7 243.5C189.5 241.4 189.8 241.5 188.9 239.8C188 238.1 186.9 236.2 186.4 233.4C185.9 230.6 186.1 224.7 186 223" style="stroke-width:1.1;animation-delay:2s"/></g><g class="tm-b" style="transform-origin:252px 283px;--sd:3.58s;--sa:2.4deg"><path class="tm-s tm-sy" d="M252 283C252.2 282.5 252.8 282.1 252.9 280C253 277.9 252.9 273 252.6 270.6C252.2 268.2 252.2 268.1 250.8 265.5C249.4 262.9 245.7 259.1 244.1 254.9C242.5 250.8 241.4 244.7 241.3 240.6C241.2 236.5 242 233.9 243.4 230.5C244.8 227.1 248.7 222 249.8 219.9C250.9 217.8 250 218.3 250 218" pathLength="1" style="stroke-width:1.5;--gs:0.58s;--gd:0.3s"/><path class="ray" d="M252 283C252.2 282.5 252.8 282.1 252.9 280C253 277.9 252.9 273 252.6 270.6C252.2 268.2 252.2 268.1 250.8 265.5C249.4 262.9 245.7 259.1 244.1 254.9C242.5 250.8 241.4 244.7 241.3 240.6C241.2 236.5 242 233.9 243.4 230.5C244.8 227.1 248.7 222 249.8 219.9C250.9 217.8 250 218.3 250 218" style="stroke-width:1.1;animation-delay:3.41s"/><path class="tm-s tm-sb" d="M250 218C249.7 217.7 248.6 216.9 248.1 216.1C247.6 215.2 247.3 215.2 247.2 212.9C247.1 210.7 246.9 205.7 247.4 202.6C247.9 199.5 248.7 197.3 250.2 194.5C251.7 191.7 254.8 188.5 256.4 185.9C258 183.3 259 181 259.8 178.9C260.6 176.8 261 174.8 261 173.1C261 171.4 260.2 169.7 260 169" pathLength="1" style="stroke-width:1.5;--gs:0.58s;--gd:0.23s"/><path class="ray" d="M250 218C249.7 217.7 248.6 216.9 248.1 216.1C247.6 215.2 247.3 215.2 247.2 212.9C247.1 210.7 246.9 205.7 247.4 202.6C247.9 199.5 248.7 197.3 250.2 194.5C251.7 191.7 254.8 188.5 256.4 185.9C258 183.3 259 181 259.8 178.9C260.6 176.8 261 174.8 261 173.1C261 171.4 260.2 169.7 260 169" style="stroke-width:1.1;animation-delay:3.41s"/><path class="tm-s tm-sy" d="M250 218C250.5 216.4 251.8 211.6 253 208.7C254.2 205.8 253.9 205.2 257.5 200.6C261.1 196 270.4 186.4 274.6 181.2C278.8 176 280.8 173.9 282.8 169.5C284.9 165.1 286.2 158 286.9 154.8C287.6 151.6 287.2 151.5 286.9 150.2C286.6 148.9 285.3 147.5 285 147" pathLength="1" style="stroke-width:2;--gs:0.58s;--gd:0.36s"/><path class="ray" d="M250 218C250.5 216.4 251.8 211.6 253 208.7C254.2 205.8 253.9 205.2 257.5 200.6C261.1 196 270.4 186.4 274.6 181.2C278.8 176 280.8 173.9 282.8 169.5C284.9 165.1 286.2 158 286.9 154.8C287.6 151.6 287.2 151.5 286.9 150.2C286.6 148.9 285.3 147.5 285 147" style="stroke-width:1.1;animation-delay:3.41s"/><path class="tm-s tm-sb" d="M258 167C257.7 167 258 167.8 256.2 166.9C254.4 166 249.9 163.6 247.1 161.8C244.3 160.1 241.9 158.3 239.6 156.4C237.3 154.5 235.8 153.3 233.4 150.2C231 147.1 226.4 140 225 138" pathLength="1" style="stroke-width:2;--gs:0.83s;--gd:0.2s"/><path class="ray" d="M258 167C257.7 167 258 167.8 256.2 166.9C254.4 166 249.9 163.6 247.1 161.8C244.3 160.1 241.9 158.3 239.6 156.4C237.3 154.5 235.8 153.3 233.4 150.2C231 147.1 226.4 140 225 138" style="stroke-width:1.1;animation-delay:4.23s"/><path class="tm-s tm-sb" d="M259 166C258.7 165.1 259.3 163.7 257.1 160.4C254.9 157.1 247.9 149.8 245.6 146.2C243.3 142.6 243.8 141.2 243.2 138.9C242.6 136.6 242 134.5 242 132.1C242 129.7 242.5 127 243.1 124.6C243.7 122.2 244.8 119.2 245.6 117.8C246.4 116.4 247.6 116.3 248 116" pathLength="1" style="stroke-width:1.5;--gs:0.83s;--gd:0.25s"/><path class="ray" d="M259 166C258.7 165.1 259.3 163.7 257.1 160.4C254.9 157.1 247.9 149.8 245.6 146.2C243.3 142.6 243.8 141.2 243.2 138.9C242.6 136.6 242 134.5 242 132.1C242 129.7 242.5 127 243.1 124.6C243.7 122.2 244.8 119.2 245.6 117.8C246.4 116.4 247.6 116.3 248 116" style="stroke-width:1.1;animation-delay:4.24s"/><circle class="tm-d" cx="286.6" cy="143.5" r="4.2" style="transform-origin:286.6px 143.5px;--gs:0.97s"/><g class="tm-k" style="transform-origin:226.4px 132.1px;--gs:1.05s;--kd:0.8s"><path d="M226.4 122.9L227.32 129.89L229.98 128.52L228.61 131.18L235.6 132.1L228.61 133.02L229.98 135.68L227.32 134.31L226.4 141.3L225.48 134.31L222.82 135.68L224.19 133.02L217.2 132.1L224.19 131.18L222.82 128.52L225.48 129.89Z"/><circle cx="226.4" cy="132.1" r="2.24"/></g></g><g class="tm-b" style="transform-origin:259px 304.4px;--sd:4.41s;--sa:-2.4deg"><path class="tm-s tm-sb" d="M259 304.4C259 302.9 258.6 298.7 259.2 295.4C259.8 292.1 262.1 287.5 262.9 284.7C263.7 281.9 263.8 281.3 263.9 278.8C264 276.3 264.3 273.2 263.8 269.6C263.3 266 261.4 260.8 261.1 257.2C260.8 253.6 261 250.8 261.9 248.1C262.8 245.4 263 244 266.4 241C269.8 238 279.4 231.8 282 230" pathLength="1" style="stroke-width:1.5;--gs:0.15s;--gd:0.37s"/><path class="ray" d="M259 304.4C259 302.9 258.6 298.7 259.2 295.4C259.8 292.1 262.1 287.5 262.9 284.7C263.7 281.9 263.8 281.3 263.9 278.8C264 276.3 264.3 273.2 263.8 269.6C263.3 266 261.4 260.8 261.1 257.2C260.8 253.6 261 250.8 261.9 248.1C262.8 245.4 263 244 266.4 241C269.8 238 279.4 231.8 282 230" style="stroke-width:1.1;animation-delay:2s"/></g><g class="tm-b" style="transform-origin:261.2px 311.9px;--sd:5.24s;--sa:2.4deg"><path class="tm-s tm-sg" d="M261.2 311.9C262.6 311.1 268 309.2 269.8 307.1C271.6 305 271.8 302.6 272 299.5C272.2 296.4 271 291.4 271.2 288.3C271.4 285.2 272.1 283.5 273.2 281.1C274.2 278.7 275.1 276.8 277.5 273.9C279.9 271 282.6 267.4 287.5 263.7C292.4 260 302.2 255.2 306.9 251.7C311.6 248.2 313.8 246 315.8 242.5C317.8 239 318.1 233.9 318.8 230.8C319.5 227.7 319.8 226 319.8 224.1C319.8 222.2 319 220.8 319 219.5C319 218.2 319.8 216.6 320 216" pathLength="1" style="stroke-width:2;--gs:0.15s;--gd:0.53s"/><path class="ray" d="M261.2 311.9C262.6 311.1 268 309.2 269.8 307.1C271.6 305 271.8 302.6 272 299.5C272.2 296.4 271 291.4 271.2 288.3C271.4 285.2 272.1 283.5 273.2 281.1C274.2 278.7 275.1 276.8 277.5 273.9C279.9 271 282.6 267.4 287.5 263.7C292.4 260 302.2 255.2 306.9 251.7C311.6 248.2 313.8 246 315.8 242.5C317.8 239 318.1 233.9 318.8 230.8C319.5 227.7 319.8 226 319.8 224.1C319.8 222.2 319 220.8 319 219.5C319 218.2 319.8 216.6 320 216" style="stroke-width:1.1;animation-delay:2s"/><path class="tm-s tm-sb" d="M321 215C322.6 213.4 326 209.1 330.6 205.6C335.2 202.1 345.1 196.7 348.9 193.8C352.7 190.9 352.4 190.2 353.6 188.1C354.8 186 355.6 182.2 356 181" pathLength="1" style="stroke-width:1.5;--gs:0.68s;--gd:0.22s"/><path class="ray" d="M321 215C322.6 213.4 326 209.1 330.6 205.6C335.2 202.1 345.1 196.7 348.9 193.8C352.7 190.9 352.4 190.2 353.6 188.1C354.8 186 355.6 182.2 356 181" style="stroke-width:1.1;animation-delay:3.75s"/><path class="tm-s tm-sb" d="M320 214C320 212.2 319.7 206.9 320.2 203.5C320.7 200.1 321.9 196.6 323.1 193.8C324.3 191 325.2 189.3 327.4 186.8C329.5 184.3 334.6 180.3 336 179" pathLength="1" style="stroke-width:1.5;--gs:0.69s;--gd:0.18s"/><path class="ray" d="M320 214C320 212.2 319.7 206.9 320.2 203.5C320.7 200.1 321.9 196.6 323.1 193.8C324.3 191 325.2 189.3 327.4 186.8C329.5 184.3 334.6 180.3 336 179" style="stroke-width:1.1;animation-delay:3.76s"/><circle class="tm-d" cx="339" cy="177.5" r="3.8" style="transform-origin:339px 177.5px;--gs:0.88s"/></g><g class="tm-b" style="transform-origin:289.1px 321.8px;--sd:0.07s;--sa:-2.4deg"><path class="tm-s tm-sy" d="M289.1 321.8C289.8 318.8 291.1 309.5 293.2 304C295.3 298.5 300.5 291.5 302 289" pathLength="1" style="stroke-width:2;--gs:0.15s;--gd:0.16s"/><path class="ray" d="M289.1 321.8C289.8 318.8 291.1 309.5 293.2 304C295.3 298.5 300.5 291.5 302 289" style="stroke-width:1.1;animation-delay:2s"/><path class="tm-s tm-sy" d="M303 288C303.6 287.9 304.2 288.5 306.6 287.4C309 286.2 312.6 283.2 317.2 281.1C321.8 279 330.8 275.9 334.5 275C338.2 274.1 337.4 276 339.5 276C341.6 276 343.8 275 346.8 275C349.8 275 351.9 275.2 357.7 276.2C363.5 277.2 375.9 280 381.5 280.8C387.1 281.6 388.9 281.1 391.5 280.8C394.1 280.5 395.6 279.4 397 279.2C398.4 279 396.7 280.6 400 279.8C403.3 279 410.7 277.2 416.8 274.1C422.9 271 432.1 263.7 436.5 261.2C440.9 258.7 441.2 259.4 443.4 259.1C445.6 258.8 447.6 258.9 449.7 259.2C451.8 259.5 452.1 259.4 455.7 261.1C459.2 262.8 467.3 267.7 471 269.5C474.7 271.3 476.4 271.4 477.7 272.1C479 272.9 478.8 273.7 479 274" pathLength="1" style="stroke-width:1.5;--gs:0.3s;--gd:0.82s"/><path class="ray" d="M303 288C303.6 287.9 304.2 288.5 306.6 287.4C309 286.2 312.6 283.2 317.2 281.1C321.8 279 330.8 275.9 334.5 275C338.2 274.1 337.4 276 339.5 276C341.6 276 343.8 275 346.8 275C349.8 275 351.9 275.2 357.7 276.2C363.5 277.2 375.9 280 381.5 280.8C387.1 281.6 388.9 281.1 391.5 280.8C394.1 280.5 395.6 279.4 397 279.2C398.4 279 396.7 280.6 400 279.8C403.3 279 410.7 277.2 416.8 274.1C422.9 271 432.1 263.7 436.5 261.2C440.9 258.7 441.2 259.4 443.4 259.1C445.6 258.8 447.6 258.9 449.7 259.2C451.8 259.5 452.1 259.4 455.7 261.1C459.2 262.8 467.3 267.7 471 269.5C474.7 271.3 476.4 271.4 477.7 272.1C479 272.9 478.8 273.7 479 274" style="stroke-width:1.1;animation-delay:2.5s"/><path class="tm-s tm-sg" d="M302 287C302.4 286.1 303 283.6 304.5 281.7C306 279.8 308.8 277.1 311.1 275.3C313.4 273.6 315 272.6 318.1 271.2C321.2 269.8 328 267.7 330 267" pathLength="1" style="stroke-width:2;--gs:0.31s;--gd:0.16s"/><path class="ray" d="M302 287C302.4 286.1 303 283.6 304.5 281.7C306 279.8 308.8 277.1 311.1 275.3C313.4 273.6 315 272.6 318.1 271.2C321.2 269.8 328 267.7 330 267" style="stroke-width:1.1;animation-delay:2.51s"/><path class="tm-s tm-sg" d="M335 265L337 251" pathLength="1" style="stroke-width:1.5;--gs:0.44s;--gd:0.06s"/><path class="ray" d="M335 265L337 251" style="stroke-width:1.1;animation-delay:2.95s"/><path class="tm-s tm-sg" d="M330 266L333 253" pathLength="1" style="stroke-width:1.5;--gs:0.46s;--gd:0.06s"/><path class="tm-s tm-sb" d="M340 248C342.8 246.8 351.9 243.2 356.8 240.6C361.7 238 365.3 236 369.4 232.4C373.5 228.8 378.8 222.7 381.4 219.1C384 215.5 384.1 213.1 384.8 210.9C385.5 208.7 385 207.1 385.4 206.1C385.8 205.1 386.7 205.2 387 205" pathLength="1" style="stroke-width:1.5;--gs:0.52s;--gd:0.29s"/><path class="ray" d="M340 248C342.8 246.8 351.9 243.2 356.8 240.6C361.7 238 365.3 236 369.4 232.4C373.5 228.8 378.8 222.7 381.4 219.1C384 215.5 384.1 213.1 384.8 210.9C385.5 208.7 385 207.1 385.4 206.1C385.8 205.1 386.7 205.2 387 205" style="stroke-width:1.1;animation-delay:3.2s"/><path class="tm-s tm-sy" d="M332 252C330.9 252.4 328.6 252.7 325.5 254.2C322.4 255.7 316.6 259 313.4 260.9C310.2 262.8 307.7 264.5 306.2 265.8C304.7 267.1 305.7 267.3 304.2 268.8C302.7 270.3 299.5 272.2 297.1 274.9C294.7 277.6 292.1 280.9 289.9 285.2C287.7 289.5 285.2 297.9 283.9 300.8C282.6 303.7 282.8 302.5 282.3 302.6C281.9 302.7 281.4 302.8 281.2 301.5C281 300.2 280.7 298.2 281 295.1C281.3 292 282.3 286.1 283.2 282.9C284.1 279.7 284.4 278.7 286.2 275.9C288 273.1 288.5 270.5 293.8 266.2C299.1 261.9 310.4 254.2 318.1 250C325.8 245.8 331.9 244.8 339.9 240.8C347.8 236.8 360.5 229.6 365.8 226.1C371.1 222.6 370.4 221.7 371.6 219.8C372.8 217.9 372.9 216.9 373 214.9C373.1 212.9 372.2 209.2 372 208" pathLength="1" style="stroke-width:2;--gs:0.52s;--gd:0.95s"/><path class="ray" d="M332 252C330.9 252.4 328.6 252.7 325.5 254.2C322.4 255.7 316.6 259 313.4 260.9C310.2 262.8 307.7 264.5 306.2 265.8C304.7 267.1 305.7 267.3 304.2 268.8C302.7 270.3 299.5 272.2 297.1 274.9C294.7 277.6 292.1 280.9 289.9 285.2C287.7 289.5 285.2 297.9 283.9 300.8C282.6 303.7 282.8 302.5 282.3 302.6C281.9 302.7 281.4 302.8 281.2 301.5C281 300.2 280.7 298.2 281 295.1C281.3 292 282.3 286.1 283.2 282.9C284.1 279.7 284.4 278.7 286.2 275.9C288 273.1 288.5 270.5 293.8 266.2C299.1 261.9 310.4 254.2 318.1 250C325.8 245.8 331.9 244.8 339.9 240.8C347.8 236.8 360.5 229.6 365.8 226.1C371.1 222.6 370.4 221.7 371.6 219.8C372.8 217.9 372.9 216.9 373 214.9C373.1 212.9 372.2 209.2 372 208" style="stroke-width:1.1;animation-delay:3.21s"/><circle class="tm-d" cx="369.3" cy="206.7" r="3.3" style="transform-origin:369.3px 206.7px;--gs:0.86s"/><circle class="tm-d" cx="280.2" cy="309.7" r="5" style="transform-origin:280.2px 309.7px;--gs:0.17s"/><g class="tm-k" style="transform-origin:385.3px 199.6px;--gs:0.84s;--kd:0.1s"><path d="M385.3 191.55L386.1 197.67L388.43 196.47L387.23 198.8L393.35 199.6L387.23 200.4L388.43 202.73L386.1 201.53L385.3 207.65L384.5 201.53L382.17 202.73L383.37 200.4L377.25 199.6L383.37 198.8L382.17 196.47L384.5 197.67Z"/><circle cx="385.3" cy="199.6" r="1.96"/></g></g><g class="tm-b" style="transform-origin:293px 247px;--sd:0.9s;--sa:2.4deg"><path class="tm-s tm-sb" d="M293 247C294.1 246.1 297.6 243.5 299.6 241.4C301.6 239.3 303.7 236.5 304.9 234.2C306.1 231.9 306.5 230.1 306.8 227.5C307.1 224.9 307.2 221.2 306.8 218.6C306.4 216 305.6 214.1 304.5 212C303.4 209.9 301.2 207.4 299.9 205.9C298.6 204.4 298.5 204 296.5 203.2C294.5 202.4 289.4 201.4 288 201" pathLength="1" style="stroke-width:1.5;--gs:0.48s;--gd:0.27s"/><path class="ray" d="M293 247C294.1 246.1 297.6 243.5 299.6 241.4C301.6 239.3 303.7 236.5 304.9 234.2C306.1 231.9 306.5 230.1 306.8 227.5C307.1 224.9 307.2 221.2 306.8 218.6C306.4 216 305.6 214.1 304.5 212C303.4 209.9 301.2 207.4 299.9 205.9C298.6 204.4 298.5 204 296.5 203.2C294.5 202.4 289.4 201.4 288 201" style="stroke-width:1.1;animation-delay:3.08s"/><g class="tm-k" style="transform-origin:282.6px 202.6px;--gs:0.64s;--kd:1.2s"><path d="M282.6 194.55L283.4 200.67L285.73 199.47L284.53 201.8L290.65 202.6L284.53 203.4L285.73 205.73L283.4 204.53L282.6 210.65L281.8 204.53L279.47 205.73L280.67 203.4L274.55 202.6L280.67 201.8L279.47 199.47L281.8 200.67Z"/><circle cx="282.6" cy="202.6" r="1.96"/></g></g><g class="tm-b" style="transform-origin:313.8px 318.4px;--sd:1.73s;--sa:-2.4deg"><path class="tm-s tm-sb" d="M313.8 318.4C315.4 317.1 321.7 311.9 323.7 310.5C325.7 309.1 325.6 310.1 326 310" pathLength="1" style="stroke-width:2;--gs:0.15s;--gd:0.07s"/><path class="ray" d="M313.8 318.4C315.4 317.1 321.7 311.9 323.7 310.5C325.7 309.1 325.6 310.1 326 310" style="stroke-width:1.1;animation-delay:2s"/><path class="tm-s tm-sg" d="M312.2 325.2C310.3 323.2 302.8 315.3 300.8 313C298.8 310.7 300.1 312.2 300 311.5C299.9 310.8 299.7 310.1 300.4 308.5C301.1 306.9 303.2 303.5 304.4 301.8C305.6 300.1 304.5 300.3 307.8 298.2C311.1 296.1 321.3 290.5 324 289" pathLength="1" style="stroke-width:2;--gs:0.15s;--gd:0.23s"/><path class="ray" d="M312.2 325.2C310.3 323.2 302.8 315.3 300.8 313C298.8 310.7 300.1 312.2 300 311.5C299.9 310.8 299.7 310.1 300.4 308.5C301.1 306.9 303.2 303.5 304.4 301.8C305.6 300.1 304.5 300.3 307.8 298.2C311.1 296.1 321.3 290.5 324 289" style="stroke-width:1.1;animation-delay:2s"/><path class="tm-s tm-sb" d="M312.5 320.9C313.4 319 316.6 312.1 318 309.4C319.4 306.7 320.1 306 321.1 304.9C322.1 303.8 323.5 303.3 324 303" pathLength="1" style="stroke-width:2;--gs:0.15s;--gd:0.09s"/><path class="ray" d="M312.5 320.9C313.4 319 316.6 312.1 318 309.4C319.4 306.7 320.1 306 321.1 304.9C322.1 303.8 323.5 303.3 324 303" style="stroke-width:1.1;animation-delay:2s"/><circle class="tm-d" cx="326" cy="306" r="4.1" style="transform-origin:326px 306px;--gs:0.22s"/></g><g class="tm-b" style="transform-origin:331px 288px;--sd:2.56s;--sa:2.4deg"><path class="tm-s tm-sg" d="M331 288C333.4 288 340.4 287.7 345.2 288.2C350 288.7 357.5 290.5 360 291" pathLength="1" style="stroke-width:1.5;--gs:0.3s;--gd:0.13s"/><path class="ray" d="M331 288C333.4 288 340.4 287.7 345.2 288.2C350 288.7 357.5 290.5 360 291" style="stroke-width:1.1;animation-delay:2.5s"/><g class="tm-k" style="transform-origin:360.1px 286.3px;--gs:0.43s;--kd:0.7s"><path d="M360.1 279.4L360.79 284.64L362.78 283.62L361.76 285.61L367 286.3L361.76 286.99L362.78 288.98L360.79 287.96L360.1 293.2L359.41 287.96L357.42 288.98L358.44 286.99L353.2 286.3L358.44 285.61L357.42 283.62L359.41 284.64Z"/><circle cx="360.1" cy="286.3" r="1.68"/></g></g><g class="tm-b" style="transform-origin:354px 266px;--sd:3.39s;--sa:-2.4deg"><path class="tm-s tm-sg" d="M354 266C355.3 266 358.2 265.2 361.7 266.2C365.2 267.2 372.1 270.7 375.1 271.8C378.1 272.9 376.8 272.6 379.7 272.8C382.6 273 387.9 273.4 392.3 272.8C396.7 272.2 401.7 271.4 405.8 269.1C409.9 266.8 415.1 260.7 417 259" pathLength="1" style="stroke-width:1.5;--gs:0.58s;--gd:0.3s"/><path class="ray" d="M354 266C355.3 266 358.2 265.2 361.7 266.2C365.2 267.2 372.1 270.7 375.1 271.8C378.1 272.9 376.8 272.6 379.7 272.8C382.6 273 387.9 273.4 392.3 272.8C396.7 272.2 401.7 271.4 405.8 269.1C409.9 266.8 415.1 260.7 417 259" style="stroke-width:1.1;animation-delay:3.42s"/><path class="tm-s tm-sg" d="M418 257C418.4 256.1 419.1 253.4 420.2 251.5C421.3 249.6 422.5 247.9 424.6 245.6C426.7 243.3 430.1 239.7 432.6 237.6C435.1 235.5 437.5 234 439.8 233.1C442.1 232.2 444.2 232.2 446.5 232C448.8 231.8 449.6 231.2 453.4 232.2C457.2 233.2 465.3 236.7 469.1 237.8C472.9 238.9 474.2 239 476.2 239C478.2 239 480.2 238.2 481 238" pathLength="1" style="stroke-width:1.5;--gs:0.77s;--gd:0.33s"/><path class="ray" d="M418 257C418.4 256.1 419.1 253.4 420.2 251.5C421.3 249.6 422.5 247.9 424.6 245.6C426.7 243.3 430.1 239.7 432.6 237.6C435.1 235.5 437.5 234 439.8 233.1C442.1 232.2 444.2 232.2 446.5 232C448.8 231.8 449.6 231.2 453.4 232.2C457.2 233.2 465.3 236.7 469.1 237.8C472.9 238.9 474.2 239 476.2 239C478.2 239 480.2 238.2 481 238" style="stroke-width:1.1;animation-delay:4.03s"/><circle class="tm-d" cx="444.8" cy="251.8" r="4" style="transform-origin:444.8px 251.8px;--gs:1.11s"/><g class="tm-k" style="transform-origin:487.4px 238.3px;--gs:1.12s;--kd:0.8s"><path d="M487.4 230.25L488.2 236.37L490.53 235.17L489.33 237.5L495.45 238.3L489.33 239.1L490.53 241.43L488.2 240.23L487.4 246.35L486.6 240.23L484.27 241.43L485.47 239.1L479.35 238.3L485.47 237.5L484.27 235.17L486.6 236.37Z"/><circle cx="487.4" cy="238.3" r="1.96"/></g></g><g class="tm-b" style="transform-origin:363px 306px;--sd:4.22s;--sa:2.4deg"><path class="tm-s tm-sb" d="M363 306C364.1 306.1 367.3 305.7 369.4 306.4C371.5 307.1 372.1 306.8 375.6 310C379.1 313.2 386.8 322 390.6 325.6C394.4 329.2 396.1 330.4 398.5 331.8C400.9 333.2 403.1 333.4 405.2 333.8C407.3 334.2 410 334 411 334" pathLength="1" style="stroke-width:2;--gs:0.33s;--gd:0.25s"/><path class="ray" d="M363 306C364.1 306.1 367.3 305.7 369.4 306.4C371.5 307.1 372.1 306.8 375.6 310C379.1 313.2 386.8 322 390.6 325.6C394.4 329.2 396.1 330.4 398.5 331.8C400.9 333.2 403.1 333.4 405.2 333.8C407.3 334.2 410 334 411 334" style="stroke-width:1.1;animation-delay:2.6s"/></g><g class="tm-b" style="transform-origin:399px 182px;--sd:5.05s;--sa:-2.4deg"><path class="tm-s tm-sb" d="M399 182L395 193" pathLength="1" style="stroke-width:1.5;--gs:1.03s;--gd:0.05s"/><circle class="tm-d" cx="401" cy="170" r="4.1" style="transform-origin:401px 170px;--gs:1.06s"/></g><g class="tm-b" style="transform-origin:430px 295px;--sd:5.88s;--sa:2.4deg"><path class="tm-s tm-sg" d="M430 295L439 290" pathLength="1" style="stroke-width:1.5;--gs:0.67s;--gd:0.04s"/></g><g class="tm-b" style="transform-origin:493px 269px;--sd:0.71s;--sa:-2.4deg"><path class="tm-s tm-sb" d="M493 269C492.2 268.7 489.2 268.4 488.4 267.4C487.6 266.4 488.1 263.7 488 263" pathLength="1" style="stroke-width:1.5;--gs:1.01s;--gd:0.04s"/><g class="tm-k" style="transform-origin:487.7px 275.5px;--gs:0.98s;--kd:2.9s"><path d="M487.7 264L488.84 272.74L492.17 271.03L490.46 274.36L499.2 275.5L490.46 276.64L492.17 279.97L488.84 278.26L487.7 287L486.56 278.26L483.23 279.97L484.94 276.64L476.2 275.5L484.94 274.36L483.23 271.03L486.56 272.74Z"/><circle cx="487.7" cy="275.5" r="2.8"/></g></g><path class="tm-head" fill="url(#tmpow-h)" d="M259.0 418.2 252.0 418.4 247.0 417.2 239.0 413.2 227.0 404.4 217.0 395.2 210.0 387.3 205.8 381.0 200.4 370.0 196.3 366.0 189.0 361.4 183.6 356.0 177.7 347.0 174.6 338.0 174.8 329.0 175.9 326.0 179.0 321.6 181.0 320.6 188.0 320.8 192.2 322.0 199.0 328.1 203.0 328.8 206.0 328.4 208.5 327.0 213.7 321.0 219.2 319.0 226.0 312.9 235.0 312.4 240.0 311.1 244.4 307.0 246.8 302.0 248.0 301.0 256.0 300.5 258.0 300.9 262.2 304.0 265.0 307.5 268.0 310.1 276.0 311.9 278.0 313.1 281.0 313.9 285.0 317.1 293.0 318.9 299.0 324.1 303.0 324.8 307.0 324.1 312.8 319.0 316.0 318.5 320.0 318.6 328.0 320.9 331.4 324.0 333.2 327.0 334.4 331.0 334.4 337.0 331.3 346.0 325.0 356.3 320.3 361.0 314.0 365.1 311.8 366.0 308.6 369.0 303.3 380.0 300.2 385.0 294.4 392.0 286.5 400.0 279.3 406.0 268.0 414.2 259.0 418.2Z"/><path class="tm-face" fill="url(#tmpow-f)" d="M259.0 418.1 253.0 418.4 246.0 416.7 238.8 413.0 226.6 404.0 217.0 395.1 209.8 387.0 205.9 381.0 201.7 372.0 198.3 367.0 197.6 364.0 197.6 335.0 199.0 331.0 201.0 329.5 206.0 328.3 208.0 327.3 213.8 321.0 220.0 318.3 226.0 313.3 229.0 312.6 235.0 312.3 240.0 311.0 243.5 308.0 248.0 302.6 250.8 301.0 253.0 300.6 256.0 300.7 259.0 301.9 262.1 304.0 265.5 308.0 268.0 310.0 275.0 311.9 281.0 314.3 285.1 317.0 293.0 319.3 299.0 324.0 303.0 324.7 308.0 324.3 310.0 325.0 311.7 327.0 312.4 330.0 312.3 363.0 311.1 366.0 307.3 371.0 302.1 382.0 294.0 392.4 286.0 400.4 268.2 414.0 259.0 418.1Z"/></svg></div>
+    <div><div class="eyebrow">Tantra build plan</div><h1>VCP Webinar Build Tasks</h1></div>
+  </div>
+  <p class="lede">Everything it takes to build and launch Shaun's webinar for VCP Group, <b>"The perfect storm for business owners"</b>, from the kick-off on <b>Tuesday 1 December</b> to the live session on <b>Tuesday 29 December</b>. The audience is founders and MDs of marketing agencies turning over £1M to £5M. The call to action is a booked conversation that leads to the <b>£2,500 + VAT Financial Mechanics Review</b>. The <b>GrowthClub team</b> runs the build. <b>Shaun</b> supplies the inputs, makes the open decisions, approves everything before it goes out, presents the webinar and takes the sales calls. Ticks are shared with everyone who opens this page.</p>
+  <div class="stats">
+    <div class="stat"><div class="k">Done</div><div class="v" id="pct">0%</div><div class="s" id="cnt">0 of 0 tasks</div><div class="bar"><i id="barfill"></i></div></div>
+    <div class="stat"><div class="k">Webinar</div><div class="v" id="togo">Tue 29 Dec</div><div class="s" id="togonote">The perfect storm for business owners</div></div>
+    <div class="stat"><div class="k">Shaun's goal</div><div class="v">40 clients</div><div class="s">at £2,500 a month on the Value Acceleration Programme</div></div>
+  </div>
+  <nav class="days" id="days" aria-label="Weeks"></nav>
+  <div class="legend"><span>Owner:</span><span class="tag team">GrowthClub team</span><span class="tag shaun">Shaun</span><span class="tag both">Together</span><span class="sync"><span class="dot" id="syncdot"></span><span id="synctext">Loading shared ticks</span></span></div>
+</header>
+
+<div class="tools">
+  <div class="seg" role="group" aria-label="Show tasks">
+    <button type="button" data-show="all" aria-pressed="true">All tasks</button>
+    <button type="button" data-show="open" aria-pressed="false">Still to do</button>
+    <button type="button" data-show="shaun" aria-pressed="false">Shaun's tasks</button>
+    <button type="button" data-show="team" aria-pressed="false">GrowthClub team's tasks</button>
+  </div>
+</div>
+
+<div id="plan"></div>
+
+<h2 class="big">Decisions still open</h2>
+<p class="lede">These were left open on the kick-off call. Each one holds up tasks above, so each has a date it is needed by.</p>
+<div class="tablewrap"><table>
+  <thead><tr><th>Decision</th><th>Options and what it depends on</th><th>Who decides</th><th>Needed by</th></tr></thead>
+  <tbody>
+    <tr><td><b>Audience</b></td><td>UK, US or both, decided from the TAM check.</td><td>Shaun</td><td class="n">Fri 11 Dec</td></tr>
+    <tr><td><b>Webinar time</b></td><td>The usual slot is 12 to 1 pm UK time. A US audience needs a later slot.</td><td>Together</td><td class="n">Fri 11 Dec</td></tr>
+    <tr><td><b>CRM</b></td><td>Tantra is planned. To confirm with Shaun, who works in Red OS; his clients use HubSpot.</td><td>Shaun</td><td class="n">Fri 11 Dec</td></tr>
+    <tr><td><b>Webinar room</b></td><td>The platform that hosts the live session. It must pass sign ups to the CRM.</td><td>Together</td><td class="n">Fri 11 Dec</td></tr>
+    <tr><td><b>LinkedIn tool</b></td><td>Mike Jones's tool now, or the AI version once it is ready.</td><td>Shaun</td><td class="n">Mon 7 Dec</td></tr>
+    <tr><td><b>Cold email for 29 Dec</b></td><td>New inboxes are not ready in time. Pre-warmed inboxes from a vendor could send sooner, at extra cost.</td><td>Shaun</td><td class="n">Mon 7 Dec</td></tr>
+    <tr><td><b>Claude account</b></td><td>Shaun's Claude Max account, or a separate one if usage collides.</td><td>Together</td><td class="n">If usage collides</td></tr>
+  </tbody>
+</table></div>
+
+<h2 class="big">What can reach people by 29 December</h2>
+<p class="lede">Each channel needs a different run in. These limits, from the kick-off call, decide what the first session can use.</p>
+<div class="grid2">
+  <div class="calc"><h3>LinkedIn</h3>
+    <p class="eq">15, then 45, then 60 requests a day over about 3 weeks</p>
+    <p>Started in week 1, it reaches full volume just before the session. The main cold channel for 29 December.</p>
+  </div>
+  <div class="calc"><h3>Organic content and Shaun's network</h3>
+    <p class="eq">No warm up</p>
+    <p>Posts, partners and existing contacts can go out from launch day. Warm contacts usually register best.</p>
+  </div>
+  <div class="calc"><h3>Cold email</h3>
+    <p class="eq">4 to 6 weeks of warm up</p>
+    <p>Domains bought in week 1 are ready around mid to late January. For 29 December only through pre-warmed inboxes.</p>
+  </div>
+  <div class="calc"><h3>Cold calendar invites</h3>
+    <p class="eq">New Workspace, USD 100 preload, about 2 months to mature</p>
+    <p>Ready around February, for the later sessions.</p>
+  </div>
+</div>
+<div class="note"><b>Christmas week.</b> 29 December falls between Christmas and New Year. The date is agreed, so the reminders, posts and dry run are all scheduled before 24 December and nothing depends on anyone working over the break.</div>
+
+<footer>Built by the GrowthClub team from the VCP Group and POW New Media kick-off call on 1 December 2026. Dates assume the webinar runs on Tuesday 29 December 2026.</footer>
+</div>
+
+<script>
+const DAYS = [
+ {
+  "k": "w0",
+  "n": "This week",
+  "date": "Tue 1 to Sun 6 Dec",
+  "iso": [
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "b": [
+   "Week",
+   "0"
+  ],
+  "title": "Kick-off and inputs",
+  "goal": "By Sunday: every input requested from Shaun, the new Google Workspace funded, and the weekly call booked.",
+  "items": [
+   [
+    "w0-01",
+    "Kick-off call",
+    "Held Tue 1 Dec: the offer, the ICP, the webinar date and the open actions, written up in the kick-off summary.",
+    "team"
+   ],
+   [
+    "w0-02",
+    "Post the intake form and tracking sheet link in the WhatsApp group",
+    "It was promised on the call but not posted before the call ended.",
+    "team"
+   ],
+   [
+    "w0-03",
+    "Fill in the intake form and the tracking sheet",
+    "About 10 minutes. It covers the offer, prices, the ideal client, the objections that stop deals, and the brand.",
+    "shaun"
+   ],
+   [
+    "w0-04",
+    "Send Shaun the case study checklist",
+    "A list of exactly what is needed: case studies with before and after numbers, client logos cleared for use, testimonials, and the partner list.",
+    "team"
+   ],
+   [
+    "w0-05",
+    "Share the presentation deck",
+    "The current deck, so the webinar can be built from it rather than from scratch.",
+    "shaun"
+   ],
+   [
+    "w0-06",
+    "Send the case studies, logos, testimonials and partner list",
+    "Against the checklist. Only real results with the client's permission go on the pages and in the webinar.",
+    "shaun"
+   ],
+   [
+    "w0-07",
+    "Send about 20 photos for the AI image model",
+    "Mixed headshots, speaking, at a desk and in different outfits, so the model can make on-brand images of Shaun.",
+    "shaun"
+   ],
+   [
+    "w0-08",
+    "Create the new Google Workspace, preload USD 100 and send Shaun the links",
+    "For cold calendar invites. Decided on 2 Dec that the GrowthClub team does this, not Shaun. The account needs about 2 months to mature before invites go out.",
+    "team"
+   ],
+   [
+    "w0-09",
+    "Correct the persona numbers",
+    "The agency founder profile (Nick) turns over about £800k with about £100k profit, not £8M. Fix it before any copy is written from it.",
+    "team"
+   ],
+   [
+    "w0-10",
+    "Book the weekly implementation call",
+    "Same day and time each week, with Shaun and the GrowthClub team. Day to day questions stay in the WhatsApp group.",
+    "both"
+   ]
+  ]
+ },
+ {
+  "k": "w1",
+  "n": "Week 1",
+  "date": "Mon 7 to Sun 13 Dec",
+  "iso": [
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-12",
+   "2026-12-13"
+  ],
+  "b": [
+   "Week",
+   "1"
+  ],
+  "title": "Decide the audience, start the warm ups",
+  "goal": "By Friday 11 Dec: UK or US decided, the webinar time set, Tantra confirmed as the CRM, the webinar room chosen, and LinkedIn outreach started.",
+  "items": [
+   [
+    "w1-01",
+    "Run the TAM check",
+    "Count the UK and US marketing agencies at £1M to £5M turnover, with a founder, owner, MD or director to contact. Full service and single service agencies counted separately.",
+    "team"
+   ],
+   [
+    "w1-02",
+    "Decide the audience: UK, US or both",
+    "From the TAM numbers. It sets the prospect list, the webinar time and the spelling and currency in the copy.",
+    "shaun"
+   ],
+   [
+    "w1-03",
+    "Set the webinar time on Tue 29 Dec",
+    "In the audience's time zone. The usual slot is 12 to 1 pm UK time; a US audience needs a later slot.",
+    "both"
+   ],
+   [
+    "w1-04",
+    "Confirm Tantra as the CRM",
+    "Tantra is the planned CRM. Shaun works in Red OS and his clients use HubSpot, so confirm with Shaun before building on it.",
+    "shaun"
+   ],
+   [
+    "w1-05",
+    "Choose the webinar room and create the event",
+    "The platform that hosts the live session. Each sign up must register in it automatically and arrive in the CRM.",
+    "team"
+   ],
+   [
+    "w1-06",
+    "Decide on cold email for the 29 Dec session",
+    "New inboxes need 4 to 6 weeks of warm up and would miss 29 Dec. Pre-warmed inboxes from a vendor could send sooner, at extra cost.",
+    "shaun"
+   ],
+   [
+    "w1-07",
+    "Buy the sending domains and start the warm up",
+    "Separate domains for cold email and for calendar invites, never Shaun's main domain, with SPF, DKIM and DMARC set. Warm up runs in the background for the January sessions.",
+    "team"
+   ],
+   [
+    "w1-08",
+    "Connect Shaun's LinkedIn to the outreach tool",
+    "Mike Jones's tool now, or the AI version once it is ready. Sign in once and approve the two step check.",
+    "shaun"
+   ],
+   [
+    "w1-09",
+    "Start the LinkedIn ramp",
+    "About 15 connection requests a day, rising to 45 and then 60 over 3 weeks. Started now, it reaches full volume just before 29 Dec, which makes it the main cold channel for this session.",
+    "team"
+   ],
+   [
+    "w1-10",
+    "Pull and clean the prospect list",
+    "Marketing agencies in the chosen country, founder, owner, MD or director, de-duplicated by email. Shaun's existing clients and contacts go on a do not contact list.",
+    "team"
+   ],
+   [
+    "w1-11",
+    "Approve the first 25 leads",
+    "A quick look at a sample before anything goes out.",
+    "shaun"
+   ],
+   [
+    "w1-12",
+    "Write the funnel spec",
+    "One plan built from the kick-off and the intake form: the offer ladder, the ICP, the three shifts of the perfect storm, and the target of 40 clients worked back to sign ups.",
+    "team"
+   ]
+  ]
+ },
+ {
+  "k": "w2",
+  "n": "Week 2",
+  "date": "Mon 14 to Sun 20 Dec",
+  "iso": [
+   "2026-12-14",
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18",
+   "2026-12-19",
+   "2026-12-20"
+  ],
+  "b": [
+   "Week",
+   "2"
+  ],
+  "title": "Brand, pages and launch",
+  "goal": "By Friday 18 Dec: profiles rebranded, the registration page live and tested, and promotion running on every channel that is ready.",
+  "items": [
+   [
+    "w2-01",
+    "Rebrand the website and social profiles",
+    "Logo, colours, banner, bio and a link to the registration page on every profile, all matching, with a pinned post for the webinar.",
+    "both"
+   ],
+   [
+    "w2-02",
+    "Make the brand images",
+    "From Shaun's photos: profile and banner images, post images and the webinar artwork.",
+    "team"
+   ],
+   [
+    "w2-03",
+    "Build the registration and thank you pages",
+    "Form above the fold, the session in each visitor's local time, add to calendar, and a short question on the thank you page about their business.",
+    "team"
+   ],
+   [
+    "w2-04",
+    "Build the confirmation and reminders",
+    "The join link at once, then reminders 3 days, 1 day, 1 hour and 15 minutes before, and at the start. The reminders over Christmas are written and scheduled now.",
+    "team"
+   ],
+   [
+    "w2-05",
+    "Build the booking page",
+    "For the conversation that leads to the £2,500 + VAT Financial Mechanics Review: qualifier questions, Shaun's availability, instant confirmation and reminders.",
+    "team"
+   ],
+   [
+    "w2-06",
+    "Connect Shaun's calendar and set call hours",
+    "The calendar Shaun takes sales calls on, with the hours he is free for them.",
+    "shaun"
+   ],
+   [
+    "w2-07",
+    "Write the promotion content",
+    "LinkedIn messages, posts (announcement, one post on each of the three shifts, countdown, live now, replay) and a personal invite for Shaun's network and partners.",
+    "team"
+   ],
+   [
+    "w2-08",
+    "Approve the pages, messages and posts",
+    "One round of edits, then sign off.",
+    "shaun"
+   ],
+   [
+    "w2-09",
+    "Run a test sign up",
+    "A team member signs up on the live page: the join link arrives, the sign up shows in the webinar room and the CRM, and the reminders are queued. It is never counted.",
+    "team"
+   ],
+   [
+    "w2-10",
+    "Approve the launch",
+    "Shaun gives the go ahead. Nothing reaches a real person before this.",
+    "shaun"
+   ],
+   [
+    "w2-11",
+    "Publish the pages and schedule the posts",
+    "The approved posts go out on Shaun's channels through to 29 Dec, each with a tracked link.",
+    "team"
+   ],
+   [
+    "w2-12",
+    "Invite Shaun's network and partners",
+    "A personal message to existing contacts and the partner list. Warm channels need no warm up and usually register best.",
+    "shaun"
+   ]
+  ]
+ },
+ {
+  "k": "w3",
+  "n": "Run up",
+  "date": "Mon 21 to Mon 28 Dec",
+  "iso": [
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-25",
+   "2026-12-26",
+   "2026-12-27",
+   "2026-12-28"
+  ],
+  "b": [
+   "Week",
+   "3"
+  ],
+  "title": "Promote through Christmas",
+  "goal": "Sign ups growing every day, and the deck, offer and dry run done before Christmas Eve.",
+  "items": [
+   [
+    "w3-01",
+    "Draft the run of show",
+    "The three shifts, the Rocket framework, one or two case studies, the offer moments and the call to book a conversation, in 60 minutes.",
+    "team"
+   ],
+   [
+    "w3-02",
+    "Approve the run of show and the deck",
+    "Final say on the flow and the offer.",
+    "shaun"
+   ],
+   [
+    "w3-03",
+    "Do a dry run by Wed 23 Dec",
+    "In the webinar room with everyone who presents, before the Christmas break.",
+    "shaun"
+   ],
+   [
+    "w3-04",
+    "Build the after session follow ups",
+    "One set for people who attended (recap, offer, book a call) and one for people who missed it (the replay with its closing date).",
+    "team"
+   ],
+   [
+    "w3-05",
+    "Sort LinkedIn replies every day",
+    "Interested people get a fast answer and the registration link. A removal request blocks that person on every channel.",
+    "team"
+   ],
+   [
+    "w3-06",
+    "Check sign ups daily by channel",
+    "Adjust what is not working, and post the count in the WhatsApp group.",
+    "team"
+   ],
+   [
+    "w3-07",
+    "Match the registrant lists on Mon 28 Dec",
+    "Check the webinar room's registrants against the CRM so nobody misses a reminder.",
+    "team"
+   ]
+  ]
+ },
+ {
+  "k": "w4",
+  "n": "Webinar",
+  "date": "Tue 29 Dec",
+  "iso": [
+   "2026-12-29"
+  ],
+  "b": [
+   "Live",
+   "29"
+  ],
+  "title": "Run the webinar",
+  "goal": "A full room and booked conversations.",
+  "items": [
+   [
+    "w4-01",
+    "Check every link 3 hours before",
+    "Registration, join link, booking page and the replay page.",
+    "team"
+   ],
+   [
+    "w4-02",
+    "Present the session",
+    "Join 15 minutes early, make the offers on time and end at 60 minutes.",
+    "shaun"
+   ],
+   [
+    "w4-03",
+    "Start the follow ups",
+    "Two hours after the session each person is marked attended or missed, and the right follow ups start.",
+    "team"
+   ],
+   [
+    "w4-04",
+    "Post the replay",
+    "Download the recording and put it on the replay page.",
+    "team"
+   ],
+   [
+    "w4-05",
+    "Take the sales calls",
+    "Calls come in from the booking page with each person's answers attached.",
+    "shaun"
+   ]
+  ]
+ },
+ {
+  "k": "w5",
+  "n": "After 29 Dec",
+  "date": "January onward",
+  "iso": [],
+  "b": [
+   "Every",
+   "Wk"
+  ],
+  "title": "Keep it running",
+  "goal": "Turn the first session into a repeatable funnel towards 40 clients at £2,500 a month.",
+  "items": [
+   [
+    "w5-01",
+    "Weekly implementation call",
+    "Running review, 30 to 45 minutes.",
+    "both",
+    [
+     "Sign ups, attendance and calls booked against the target",
+     "Reviews and programme sales",
+     "LinkedIn, email and calendar sender health",
+     "What changes for the next session",
+     "Next session date"
+    ]
+   ],
+   [
+    "w5-02",
+    "First session debrief",
+    "Show up rate, response to each offer moment, calls booked, held and closed, and what to change.",
+    "both"
+   ],
+   [
+    "w5-03",
+    "Set the next session date",
+    "With the time in the same audience time zone.",
+    "both"
+   ],
+   [
+    "w5-04",
+    "Start cold email",
+    "Once the inboxes finish their 4 to 6 week warm up, around mid to late January. Grow by adding inboxes, never by raising the daily limit on one.",
+    "team"
+   ],
+   [
+    "w5-05",
+    "Start cold calendar invites",
+    "Once the new Workspace has matured, around February. Small waves in the audience's time zone, spread evenly across the senders.",
+    "team"
+   ],
+   [
+    "w5-06",
+    "Keep the long term nurture going",
+    "A regular email to everyone who has not bought yet, with an invite to each new session.",
+    "team"
+   ],
+   [
+    "w5-07",
+    "Welcome new clients",
+    "A welcome message, and they come off every promotion and nurture sequence.",
+    "team"
+   ]
+  ]
+ }
+];
+const OWN = {team:["team","GrowthClub team"], shaun:["shaun","Shaun"], both:["both","Together"]};
+const ALL = DAYS.flatMap(d=>d.items.map(i=>i[0]));
+let done = {};
+let busy = new Set();
+const SITE = location.hostname === "100k.usetantra.com";
+let db = null;
+
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+const TICK = '<svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.2 5 8.6 9.6 3.6"/></svg>';
+
+function todayIso(){ const d=new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
+
+function render(){
+  const t = todayIso();
+  document.getElementById("days").innerHTML = DAYS.map(d=>`
+    <a href="#${d.k}" class="${d.iso.includes(t)?"today":""}"><div class="dn">${esc(d.n)}</div><div class="dd">${esc(d.date)}</div><div class="dp" data-dp="${d.k}"></div></a>`).join("");
+  document.getElementById("plan").innerHTML = DAYS.map(d=>`
+    <section class="day" id="${d.k}">
+      <div class="dayhead">
+        <div class="daybadge"><div><small>${esc(d.b[0])}</small><b>${esc(d.b[1])}</b></div></div>
+        <h2>${esc(d.n)}: ${esc(d.date)}. ${esc(d.title)}</h2>
+        <div class="goal">${esc(d.goal)}</div>
+        <span class="count" data-count="${d.k}"></span>
+      </div>
+      <div class="daybar"><i data-bar="${d.k}"></i></div>
+      <ul class="tasks">${d.items.map(([id,tt,ds,o,ag])=>`
+        <li><label class="task" data-id="${id}">
+          <input type="checkbox" id="cb-${id}" data-id="${id}">
+          <span class="box" aria-hidden="true">${TICK}</span>
+          <span><span class="tt"><strong>${esc(tt)}</strong><span class="tag ${OWN[o][0]}">${OWN[o][1]}</span></span>
+          <div class="d">${esc(ds)}</div>${ag?`<ul class="agenda">${ag.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}</span>
+        </label></li>`).join("")}
+      </ul>
+    </section>`).join("");
+  document.getElementById("plan").addEventListener("change", e=>{
+    const cb = e.target.closest("input[type=checkbox]"); if(!cb) return;
+    setDone(cb.dataset.id, cb.checked);
+  });
+}
+
+function paint(){
+  let n = 0;
+  for(const id of ALL){
+    const on = !!done[id]; if(on) n++;
+    const cb = document.getElementById("cb-"+id); if(cb) cb.checked = on;
+    const lab = cb && cb.closest(".task"); if(lab) lab.classList.toggle("done", on);
+  }
+  for(const d of DAYS){
+    const c = d.items.filter(i=>done[i[0]]).length, tot = d.items.length;
+    const txt = c===tot ? "All done" : `${c} of ${tot}`;
+    const el = document.querySelector(`[data-count="${d.k}"]`); if(el) el.textContent = txt;
+    const dp = document.querySelector(`[data-dp="${d.k}"]`); if(dp) dp.textContent = txt;
+    const b = document.querySelector(`[data-bar="${d.k}"]`); if(b) b.style.width = Math.round(c*100/tot)+"%";
+  }
+  const pct = Math.round(n*100/ALL.length);
+  document.getElementById("pct").textContent = pct+"%";
+  document.getElementById("cnt").textContent = `${n} of ${ALL.length} tasks`;
+  document.getElementById("barfill").style.width = pct+"%";
+}
+
+function setSync(on, text){
+  document.getElementById("syncdot").classList.toggle("on", on);
+  document.getElementById("synctext").textContent = text;
+}
+const LK = "vcp-webinar-ticks-v1";
+function saveLocal(){ try{ localStorage.setItem(LK, JSON.stringify(done)); }catch(e){} }
+function loadLocal(){ try{ const v = JSON.parse(localStorage.getItem(LK)||"{}"); if(v && typeof v==="object") done = v; }catch(e){} }
+
+async function setDone(id, on){
+  if(on) done[id] = true; else delete done[id];
+  paint(); saveLocal();
+  busy.add(id);
+  try{
+    if(SITE){
+      const r = await fetch("api/ticks/"+id, {method:"PUT", headers:{"content-type":"application/json"}, body:JSON.stringify({done:on})});
+      if(!r.ok) throw new Error(r.status);
+      setSync(true, "Ticks are shared with everyone who opens this page");
+    } else if(db){
+      const ref = db.collection("ticks").doc(id);
+      if(on) await ref.set({done:true, at:new Date().toISOString()}); else await ref.delete();
+    }
+  }catch(e){ setSync(false, "Could not save that tick. Check your connection and try again."); }
+  finally{ busy.delete(id); }
+}
+
+function merge(remote){
+  const next = {};
+  for(const id of ALL){ if(busy.has(id)) { if(done[id]) next[id]=true; } else if(remote[id]) next[id]=true; }
+  done = next; paint(); saveLocal();
+}
+
+async function pull(){
+  try{
+    const r = await fetch("api/ticks", {cache:"no-store"});
+    if(!r.ok) throw new Error(r.status);
+    const j = await r.json(); merge(j.ticks||{});
+    setSync(true, "Ticks are shared with everyone who opens this page");
+  }catch(e){ setSync(false, "Showing ticks saved in this browser. Shared ticks load when the connection is back."); }
+}
+
+function show(mode){
+  const p = document.getElementById("plan");
+  p.classList.toggle("hide-done", mode==="open");
+  p.classList.toggle("only-shaun", mode==="shaun");
+  p.classList.toggle("only-team", mode==="team");
+  document.querySelectorAll("[data-show]").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.show===mode)));
+}
+document.querySelectorAll("[data-show]").forEach(b=>b.addEventListener("click", ()=>show(b.dataset.show)));
+
+function countdown(){
+  const t = new Date(); t.setHours(0,0,0,0);
+  const w = new Date(2026,11,29);
+  const n = Math.round((w - t)/86400000);
+  document.getElementById("togonote").textContent =
+    n > 1 ? n+" days to go" : n === 1 ? "Tomorrow" : n === 0 ? "Today" : "The perfect storm for business owners";
+}
+render();
+countdown();
+loadLocal();
+paint();
+
+if(SITE){
+  pull();
+  setInterval(()=>{ if(!document.hidden) pull(); }, 15000);
+  document.addEventListener("visibilitychange", ()=>{ if(!document.hidden) pull(); });
+} else {
+  (async ()=>{
+    let ns = null;
+    try{ ns = window.claude && window.claude.use ? await window.claude.use("db") : null; }catch(e){ ns = null; }
+    if(!ns){ setSync(false, "Ticks save in this browser only"); return; }
+    db = ns;
+    const timer = setTimeout(()=>setSync(false, "Still loading shared ticks"), 10000);
+    db.collection("ticks").onSnapshot(snap=>{
+      clearTimeout(timer);
+      const remote = {};
+      for(const d of snap.docs){ const v = d.data(); if(v && v.done) remote[d.id] = true; }
+      merge(remote);
+      setSync(true, "Ticks are shared with everyone who opens this page");
+    }, ()=>{ clearTimeout(timer); setSync(false, "Shared ticks are not loading. Refresh the page."); });
+  })();
+}
+</script>
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6497239ecd5a8c9',t:'MTc5NjM3Mjk5Ng=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6497239ecd5a8c9',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
